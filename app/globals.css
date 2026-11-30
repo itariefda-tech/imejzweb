@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --color-alabaster: #FAF8F5;
+  --color-sand: #F2ECE4;
+  --color-wood-solid: #C49A6C;
+  --color-wood-warm: #D2B089;
+  --color-wood-light: #D9BC9A;
+  --color-teak: #9E6B43;
+  --color-walnut: #3E2A1E;
+  --color-walnut-muted: #6E5D52;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6.35rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #FAF8F5;
+    color: #3E2A1E;
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 3px solid #9E6B43;
+    outline-offset: 2px;
+  }
+}
+
+/* Utilitas aksesibilitas sesuai standar modern-web-guidance */
+.visually-hidden {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
+/* Validasi form hanya setelah interaksi pengguna (:user-invalid) */
+.field-control:user-invalid {
+  border-color: #b91c1c;
+  background-color: #fef2f2;
+}
+
+/* Garis skala penggaris halus di tepi section */
+.ruler-ticks-left {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    currentColor 0,
+    currentColor 1px,
+    transparent 1px,
+    transparent 10px
+  );
+}
+
+/* Styling pagination dot Swiper di Hero agar selaras dengan palet hangat */
+.hero-swiper-wrapper .swiper-pagination-bullet {
+  background-color: rgba(250, 248, 245, 0.75);
+  opacity: 1;
+  transition: width 250ms ease, background-color 250ms ease;
+}
+
+.hero-swiper-wrapper .swiper-pagination-bullet-active {
+  width: 20px;
+  border-radius: 9999px;
+  background-color: #9E6B43;
+}
+
+/* Marquee halus untuk katalog Office Room & Kitchen Set */
+@keyframes imejz-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-imejz-marquee {
+  animation: imejz-marquee 45s linear infinite;
+  will-change: transform;
+}
+
+.marquee-viewport:hover .animate-imejz-marquee,
+.marquee-viewport:focus-within .animate-imejz-marquee {
+  animation-play-state: paused;
+}
+
+/* Marquee vertikal lebih lambat untuk Living Room & Bedroom */
+@keyframes imejz-marquee-vertical {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+
+.animate-imejz-marquee-vertical {
+  animation: imejz-marquee-vertical 54s linear infinite;
+  will-change: transform;
+}
+
+.marquee-vertical-viewport:hover .animate-imejz-marquee-vertical,
+.marquee-vertical-viewport:focus-within .animate-imejz-marquee-vertical {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-imejz-marquee,
+  .animate-imejz-marquee-vertical {
+    animation: none;
+  }
+}

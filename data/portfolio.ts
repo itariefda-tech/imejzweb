@@ -1,0 +1,261 @@
+export interface PortfolioItem {
+  id: string;
+  title: string;
+  category:
+    | "Kitchen Set"
+    | "Bedroom"
+    | "Living Room"
+    | "Office Room"
+    | "Custom Interior";
+  location: string;
+  dimensions: string;
+  image: string;
+}
+
+/**
+ * 15 item portofolio untuk Grid 5 Kolom × 3 Baris.
+ * Seluruh gambar menggunakan foto proyek nyata di `public/images/`.
+ */
+export const portfolioItems: PortfolioItem[] = [
+  {
+    id: "pf-01",
+    title: "Kitchen Island Fluted & Kaca LED",
+    category: "Kitchen Set",
+    location: "BSD City, Tangerang",
+    dimensions: "4,5 × 3,5 m",
+    image: "/images/kitchen/Kitchenset-030.jpg",
+  },
+  {
+    id: "pf-02",
+    title: "Dapur L-Shape Marmer & Kayu Gelap",
+    category: "Kitchen Set",
+    location: "Kemang, Jakarta Selatan",
+    dimensions: "3,5 × 2,8 m",
+    image: "/images/kitchen/Kitchenset-026.jpg",
+  },
+  {
+    id: "pf-03",
+    title: "Kamar Tidur Utama LED Ambient",
+    category: "Bedroom",
+    location: "Pondok Indah, Jakarta",
+    dimensions: "4,5 × 4,0 m",
+    image: "/images/bedroom/Bedroom-025.jpg",
+  },
+  {
+    id: "pf-04",
+    title: "Kamar Tidur & Meja Rias Oak",
+    category: "Bedroom",
+    location: "Bintaro Jaya, Tangerang Selatan",
+    dimensions: "3,8 × 3,5 m",
+    image: "/images/bedroom/Bedroom_015.jpeg",
+  },
+  {
+    id: "pf-05",
+    title: "Ruang Direktur & Rak Built-in",
+    category: "Office Room",
+    location: "Kelapa Gading, Jakarta Utara",
+    dimensions: "4,0 × 3,6 m",
+    image: "/images/office/Officeroom_016.jpeg",
+  },
+  {
+    id: "pf-06",
+    title: "Kabinet Display LED Kayu Hangat",
+    category: "Living Room",
+    location: "Menteng, Jakarta Pusat",
+    dimensions: "5,0 × 4,2 m",
+    image: "/images/living/Livingroom_015.jpeg",
+  },
+  {
+    id: "pf-07",
+    title: "Interior Showroom & Display Custom",
+    category: "Custom Interior",
+    location: "Summarecon Serpong",
+    dimensions: "6,0 × 4,5 m",
+    image: "/images/custom/Custom-019.jpg",
+  },
+  {
+    id: "pf-08",
+    title: "Credenza Metal Kuningan & Marmer",
+    category: "Custom Interior",
+    location: "Dago, Bandung",
+    dimensions: "1,2 × 0,5 m",
+    image: "/images/custom/Custom-015.jpg",
+  },
+  {
+    id: "pf-09",
+    title: "Wardrobe Tinggi & Pintu Cermin",
+    category: "Bedroom",
+    location: "Pantai Indah Kapuk, Jakarta",
+    dimensions: "3,6 × 3,0 m",
+    image: "/images/bedroom/Bedroom_016.jpeg",
+  },
+  {
+    id: "pf-10",
+    title: "Kamar Tidur Wardrobe Kaca Gelap",
+    category: "Bedroom",
+    location: "Senopati, Jakarta Selatan",
+    dimensions: "3,4 × 3,0 m",
+    image: "/images/bedroom/Bedroom_017.jpeg",
+  },
+  {
+    id: "pf-11",
+    title: "Kitchen Set Linear & Sink Tanam",
+    category: "Kitchen Set",
+    location: "Alam Sutera, Tangerang",
+    dimensions: "3,2 × 2,4 m",
+    image: "/images/kitchen/Kitchenset-025.jpeg",
+  },
+  {
+    id: "pf-12",
+    title: "Ruang Rapat Meja Jati Panjang",
+    category: "Office Room",
+    location: "Cipete, Jakarta Selatan",
+    dimensions: "4,0 × 3,5 m",
+    image: "/images/office/Officeroom_015.jpeg",
+  },
+  {
+    id: "pf-13",
+    title: "Lounge & Ruang Tamu Panel Kayu",
+    category: "Living Room",
+    location: "Citraland, Surabaya",
+    dimensions: "5,5 × 4,5 m",
+    image: "/images/living/Livingroom-026.jpeg",
+  },
+  {
+    id: "pf-14",
+    title: "Ruang Kerja Eksekutif Cerah",
+    category: "Office Room",
+    location: "Kuningan, Jakarta Selatan",
+    dimensions: "4,2 × 3,4 m",
+    image: "/images/office/Officeroom_020.jpeg",
+  },
+  {
+    id: "pf-15",
+    title: "Partisi Laser-Cut & Signage Kayu",
+    category: "Custom Interior",
+    location: "Setiabudi, Bandung",
+    dimensions: "3,8 × 3,2 m",
+    image: "/images/custom/Custom-017.jpg",
+  },
+  // Halaman 2 Portofolio (15 proyek tambahan dari sisa aset nyata)
+  {
+    id: "pf-16",
+    title: "Pantry Fluted Krem & Marmer",
+    category: "Kitchen Set",
+    location: "Pantai Indah Kapuk, Jakarta",
+    dimensions: "3,6 × 2,6 m",
+    image: "/images/kitchen/Kitchenset-029.jpg",
+  },
+  {
+    id: "pf-17",
+    title: "Dapur L-Shape Kaca Aluminium",
+    category: "Kitchen Set",
+    location: "Serpong, Tangerang Selatan",
+    dimensions: "3,2 × 2,5 m",
+    image: "/images/kitchen/Kitchenset_015.jpeg",
+  },
+  {
+    id: "pf-18",
+    title: "Headboard Kisi & Panel LED",
+    category: "Bedroom",
+    location: "Cilandak, Jakarta Selatan",
+    dimensions: "4,0 × 3,6 m",
+    image: "/images/bedroom/Bedroom_019.jpeg",
+  },
+  {
+    id: "pf-19",
+    title: "Meja Belajar & Kabinet Kamar",
+    category: "Bedroom",
+    location: "Bintaro, Tangerang Selatan",
+    dimensions: "3,2 × 3,0 m",
+    image: "/images/bedroom/Bedroom_018.jpeg",
+  },
+  {
+    id: "pf-20",
+    title: "Partisi Kisi Kayu & Planter Kantor",
+    category: "Office Room",
+    location: "Sudirman, Jakarta Pusat",
+    dimensions: "5,0 × 3,0 m",
+    image: "/images/office/Officeroom_018.jpeg",
+  },
+  {
+    id: "pf-21",
+    title: "Backdrop Ruang Rapat & Rak Kaca",
+    category: "Office Room",
+    location: "SCBD, Jakarta Selatan",
+    dimensions: "4,4 × 3,8 m",
+    image: "/images/office/Officeroom_017.jpeg",
+  },
+  {
+    id: "pf-22",
+    title: "Koridor Partisi Kisi Berulang",
+    category: "Office Room",
+    location: "Mega Kuningan, Jakarta",
+    dimensions: "8,0 × 2,4 m",
+    image: "/images/office/Officeroom_021.jpeg",
+  },
+  {
+    id: "pf-23",
+    title: "Lounge Tamu Kursi Rotan & Marmer",
+    category: "Living Room",
+    location: "Kebayoran Baru, Jakarta",
+    dimensions: "5,5 × 4,5 m",
+    image: "/images/living/Livingroom-025.jpeg",
+  },
+  {
+    id: "pf-24",
+    title: "Area Terima Tamu & Konsol Kayu",
+    category: "Living Room",
+    location: "Menteng, Jakarta Pusat",
+    dimensions: "4,8 × 4,0 m",
+    image: "/images/living/Livingroom-027.jpeg",
+  },
+  {
+    id: "pf-25",
+    title: "Sofa Rotan & Cermin Dekoratif",
+    category: "Living Room",
+    location: "Karawaci, Tangerang",
+    dimensions: "4,2 × 3,5 m",
+    image: "/images/living/Livingroom-028.jpeg",
+  },
+  {
+    id: "pf-26",
+    title: "Set Meja Bundar Marmer & Panel",
+    category: "Living Room",
+    location: "Pondok Indah, Jakarta",
+    dimensions: "4,6 × 4,2 m",
+    image: "/images/living/Livingroom-029.jpg",
+  },
+  {
+    id: "pf-27",
+    title: "Panel Dinding & Lantai Kayu",
+    category: "Living Room",
+    location: "Kemang, Jakarta Selatan",
+    dimensions: "5,0 × 3,2 m",
+    image: "/images/living/Livingroom_016.jpeg",
+  },
+  {
+    id: "pf-28",
+    title: "Kabinet Teras Metal Perforated",
+    category: "Custom Interior",
+    location: "BSD City, Tangerang",
+    dimensions: "1,4 × 0,5 m",
+    image: "/images/custom/Custom-016.jpeg",
+  },
+  {
+    id: "pf-29",
+    title: "Kabinet Penyimpanan Atas Pintu",
+    category: "Custom Interior",
+    location: "Depok, Jawa Barat",
+    dimensions: "2,6 × 0,8 m",
+    image: "/images/custom/Custom-018.jpeg",
+  },
+  {
+    id: "pf-30",
+    title: "Signage & Panel Resepsionis Jati",
+    category: "Office Room",
+    location: "Thamrin, Jakarta Pusat",
+    dimensions: "3,0 × 2,6 m",
+    image: "/images/office/Officeroom_019.jpeg",
+  },
+];
