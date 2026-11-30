@@ -1,0 +1,73 @@
+import fs from "node:fs";
+import path from "node:path";
+import sharp from "sharp";
+
+const IMAGES_ROOT = path.join(process.cwd(), "public", "images");
+const MAX_WIDTH = 1280;
+const QUALITY = 78;
+const MIN_KB_TO_OPTIMIZE = 150;
+
+function walk(dir) {
+  const entries = fs.readdirSync(dir, { withFileTypes: true });
+  const files = [];
+  for (const entry of entries) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      files.push(...walk(full));
+    } else if (/\.(jpe?g|png|webp)$/i.test(entry.name)) {
+      files.push(full);
+    }
+  }
+  return files;
+}
+
+async function run() {
+  const files = walk(IMAGES_ROOT);
+  let totalBefore = 0;
+  let totalAfter = 0;
+  let optimizedCount = 0;
+
+  for (const file of files) {
+    const stat = fs.statSync(file);
+    const sizeKB = stat.size / 1024;
+    totalBefore += stat.size;
+
+    if (sizeKB < MIN_KB_TO_OPTIMIZE) {
+      totalAfter += stat.size;
+      continue;
+    }
+
+    const inputBuffer = fs.readFileSync(file);
+    const meta = await sharp(inputBuffer).metadata();
+    const needsResize = (meta.width || 0) > MAX_WIDTH;
+
+    let pipeline = sharp(inputBuffer).rotate();
+    if (needsResize) {
+      pipeline = pipeline.resize({ width: MAX_WIDTH, withoutEnlargement: true });
+    }
+
+    const outputBuffer = await pipeline
+      .jpeg({ quality: QUALITY, progressive: true, mozjpeg: true })
+      .toBuffer();
+
+    if (outputBuffer.length < stat.size) {
+      fs.writeFileSync(file, outputBuffer);
+      totalAfter += outputBuffer.length;
+      optimizedCount++;
+      console.log(
+        `OK  ${path.relative(IMAGES_ROOT, file)}: ${sizeKB.toFixed(1)} KB -> ${(outputBuffer.length / 1024).toFixed(1)} KB`
+      );
+    } else {
+      totalAfter += stat.size;
+    }
+  }
+
+  console.log(
+    `\nOptimized ${optimizedCount} files. Total: ${(totalBefore / 1024 / 1024).toFixed(2)} MB -> ${(totalAfter / 1024 / 1024).toFixed(2)} MB`
+  );
+}
+
+run().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});
