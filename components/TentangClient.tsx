@@ -24,6 +24,25 @@ import { ProductDetailModal } from "./ProductDetailModal";
 import { BlueprintDecorations } from "./BlueprintDecorations";
 import { Footer } from "./Footer";
 
+const WORKSHOP_SLIDES = [
+  {
+    src: "/images/workshop/workshop-015.jpeg",
+    alt: "Suasana pengerjaan furnitur dan kabinet kayu di workshop imejz furniture",
+  },
+  {
+    src: "/images/workshop/workshop-016.jpeg",
+    alt: "Proses produksi dan perakitan mebel custom di workshop imejz furniture",
+  },
+  {
+    src: "/images/workshop/workshop-017.jpeg",
+    alt: "Detail pengerjaan material kayu presisi oleh tim imejz furniture",
+  },
+  {
+    src: "/images/workshop/workshop-018.jpeg",
+    alt: "Aktivitas finishing dan quality control furnitur di workshop imejz furniture",
+  },
+];
+
 const TENTANG_HERO_SLIDES = [
   {
     src: "/images/bedroom/Bedroom_019.jpeg",
@@ -155,11 +174,13 @@ export function TentangClient() {
     null
   );
   const [heroSlideIdx, setHeroSlideIdx] = useState(0);
+  const [workshopSlideIdx, setWorkshopSlideIdx] = useState(0);
   const [activeSection, setActiveSection] = useState("hero-tentang");
 
   useEffect(() => {
     const timer = setInterval(() => {
       setHeroSlideIdx((prev) => (prev + 1) % TENTANG_HERO_SLIDES.length);
+      setWorkshopSlideIdx((prev) => (prev + 1) % WORKSHOP_SLIDES.length);
     }, 4500);
     return () => clearInterval(timer);
   }, []);
@@ -433,59 +454,78 @@ export function TentangClient() {
           </div>
         </section>
 
-        {/* 3. Section Jejak Langkah (Timeline Perjalanan) */}
+        {/* 3. Section Jejak Langkah (Konsep 50% Full-Bleed: Konten di Kiri, Foto di Kanan) */}
         <section
           id="jejak-langkah"
-          className="relative flex min-h-[calc(100dvh-6.35rem)] items-center overflow-hidden border-t border-[#D9BC9A]/15 bg-[#160F0A] py-16 text-[#FAF8F5] lg:py-20"
+          className="relative flex min-h-[calc(100dvh-6.35rem)] flex-col overflow-hidden border-t border-[#D9BC9A]/15 bg-[#160F0A] text-[#FAF8F5] lg:flex-row lg:items-center"
         >
+          {/* Sisi Kanan: Foto Slideshow Full-Bleed 48% Lebar Window */}
+          <div className="relative h-72 w-full shrink-0 overflow-hidden sm:h-80 lg:absolute lg:inset-y-0 lg:right-0 lg:z-[1] lg:h-full lg:w-[48%]">
+            {WORKSHOP_SLIDES.map((slide, idx) => {
+              const isActive = idx === workshopSlideIdx;
+              return (
+                <img
+                  key={slide.src}
+                  src={slide.src}
+                  alt={slide.alt}
+                  width={1200}
+                  height={900}
+                  loading={idx === 0 ? "eager" : "lazy"}
+                  aria-hidden={!isActive}
+                  className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
+                    isActive ? "opacity-100" : "pointer-events-none opacity-0"
+                  }`}
+                />
+              );
+            })}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#160F0A] via-transparent to-transparent lg:bg-gradient-to-r lg:from-[#160F0A] lg:via-[#160F0A]/65 lg:via-20% lg:to-transparent"
+            />
+          </div>
+
           <BlueprintDecorations variant="living" tone="solid" />
 
-          <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="max-w-xl">
+          {/* Sisi Kiri: Konten Jejak Langkah */}
+          <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 lg:grid lg:grid-cols-12 lg:px-8 lg:py-16">
+            <div className="lg:col-span-6 lg:pr-6">
               <p className="text-xs font-bold tracking-[0.24em] text-[#C49A6C] uppercase">
                 Jejak Langkah
               </p>
-              <h2 className="mt-3 font-serif text-[clamp(1.9rem,1.25rem+2vw,2.9rem)] font-semibold leading-[1.15] tracking-tight text-[#FAF8F5]">
+              <h2 className="mt-2.5 text-2xl font-extrabold tracking-tight text-[#FAF8F5] sm:text-3xl lg:text-4xl">
                 Perjalanan Membentuk Cara Kami Bekerja
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-[#D8CBB8]">
+              <p className="mt-2.5 text-sm leading-relaxed text-[#D8CBB8]">
                 Setiap proyek meninggalkan pelajaran yang menyempurnakan
                 pendekatan kami.
               </p>
-            </div>
 
-            <div className="mt-16 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10">
-              {JEJAK_LANGKAH.map((step) => {
-                const StepIcon = step.icon;
-                return (
-                  <div
-                    key={step.year}
-                    className="flex flex-col rounded-2xl border border-[#D9BC9A]/12 bg-[#1F150E]/60 p-6"
-                  >
-                    <div className="flex items-center justify-between gap-3">
-                      <p className="font-serif text-3xl font-medium text-[#C49A6C]">
-                        {step.year}
+              <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                {JEJAK_LANGKAH.map((step) => {
+                  const StepIcon = step.icon;
+                  return (
+                    <div
+                      key={step.year}
+                      className="rounded-2xl border border-[#D9BC9A]/20 bg-[#1F140E]/90 p-5 backdrop-blur-xs"
+                    >
+                      <div className="flex items-center justify-between gap-3">
+                        <p className="font-serif text-2xl font-semibold text-[#C49A6C]">
+                          {step.year}
+                        </p>
+                        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#C49A6C]/20 text-[#D9BC9A]">
+                          <StepIcon className="h-5 w-5" aria-hidden="true" />
+                        </div>
+                      </div>
+                      <h3 className="mt-3 text-sm font-bold text-[#FAF8F5] sm:text-base">
+                        {step.title}
+                      </h3>
+                      <p className="mt-1 text-xs leading-relaxed text-[#D8CBB8]">
+                        {step.desc}
                       </p>
-                      <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#C49A6C]/30 bg-[#C49A6C]/10 text-[#D9BC9A]">
-                        <StepIcon className="h-4 w-4" aria-hidden="true" />
-                      </span>
                     </div>
-
-                    {/* Garis horizontal + titik aksen */}
-                    <div className="mt-5 flex items-center" aria-hidden="true">
-                      <span className="h-2 w-2 shrink-0 rounded-full bg-[#C49A6C]" />
-                      <span className="h-px w-full bg-[#C49A6C]/35" />
-                    </div>
-
-                    <h3 className="mt-6 font-serif text-lg font-semibold text-[#FAF8F5]">
-                      {step.title}
-                    </h3>
-                    <p className="mt-2.5 text-xs leading-relaxed text-[#D8CBB8]/90 sm:text-sm">
-                      {step.desc}
-                    </p>
-                  </div>
-                );
-              })}
+                  );
+                })}
+              </div>
             </div>
           </div>
         </section>

@@ -17,13 +17,12 @@ import { BrandLogo } from "./BrandLogo";
 const WORKSHOP_ADDRESS =
   "Jl. Parung Jaya No.57, RT.001/RW.003, Parung Jaya, Kec. Karang Tengah, Kota Tangerang, Banten 15159";
 
-const MAPS_EMBED_URL = `https://www.google.com/maps?q=${encodeURIComponent(
-  WORKSHOP_ADDRESS
-)}&output=embed`;
+const MAPS_COORDS = "-6.2048316,106.7065454";
 
-const MAPS_EXTERNAL_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-  WORKSHOP_ADDRESS
-)}`;
+const MAPS_EMBED_URL = `https://www.google.com/maps?q=${MAPS_COORDS}&z=18&output=embed`;
+
+const MAPS_EXTERNAL_URL =
+  "https://www.google.com/maps/place/Imejz+furniture+office/@-6.2048068,106.7065473,20.6z/data=!4m15!1m8!3m7!1s0x2e69f9dd2b42a7b7:0x8aef767dbf55215!2sJl.+Parung+Jaya+No.57,+RT.001%2FRW.003,+Parung+Jaya,+Kec.+Karang+Tengah,+Kota+Tangerang,+Banten+15159,+Indonesia!3b1!8m2!3d-6.1982149!4d106.7117615!16s%2Fg%2F11pkjc7hl0!3m5!1s0x2e69f90167dd188d:0x7bcc4281031957f5!8m2!3d-6.2048316!4d106.7065454!16s%2Fg%2F11n3pp7j_k";
 
 /**
  * Shared Footer UI bernuansa kayu gelap hangat (#3E2A1E)
