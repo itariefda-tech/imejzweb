@@ -157,7 +157,7 @@ export function Footer() {
             {/* Ikon Sosial Media & Kontak di bawah Map */}
             <div className="mt-4 flex items-center gap-3">
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/imejz.furniture/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram IMEJZ Furniture"
@@ -175,7 +175,7 @@ export function Footer() {
                 <Share2 className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/garasiamal/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook IMEJZ Furniture"

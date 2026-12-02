@@ -205,7 +205,7 @@ export function PortfolioSection() {
           if (e.target === dialogRef.current) setSelectedItem(null);
         }}
         aria-labelledby="portfolio-dialog-title"
-        className="m-auto w-[calc(100%-2rem)] max-w-lg rounded-3xl border border-[#3E2A1E]/15 bg-[#FAF8F5] p-0 text-[#3E2A1E] shadow-2xl backdrop:bg-[#3E2A1E]/55"
+        className="m-auto w-[calc(100%-2rem)] max-w-[40rem] rounded-3xl border border-[#3E2A1E]/15 bg-[#FAF8F5] p-0 text-[#3E2A1E] shadow-2xl backdrop:bg-[#3E2A1E]/55"
       >
         {selectedItem && (
           <div className="relative p-5 sm:p-6">

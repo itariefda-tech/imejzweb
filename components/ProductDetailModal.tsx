@@ -48,9 +48,9 @@ export function ProductDetailModal({
         if (e.target === dialogRef.current) onClose();
       }}
       aria-labelledby="modal-product-title"
-      className="m-auto w-[calc(100%-2rem)] max-w-2xl rounded-3xl border border-[#3E2A1E]/15 bg-[#FAF8F5] p-0 text-[#3E2A1E] shadow-2xl backdrop:bg-[#3E2A1E]/55 backdrop:backdrop-blur-xs"
+      className="m-auto w-[calc(100%-2rem)] max-w-[59rem] rounded-3xl border border-[#3E2A1E]/15 bg-[#FAF8F5] p-0 text-[#3E2A1E] shadow-2xl backdrop:bg-[#3E2A1E]/55 backdrop:backdrop-blur-xs"
     >
-      <div className="relative grid gap-6 p-6 sm:grid-cols-2 sm:p-8">
+      <div className="relative grid gap-8 p-6 sm:grid-cols-2 sm:p-10">
         <button
           type="button"
           onClick={onClose}

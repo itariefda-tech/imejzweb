@@ -41,6 +41,10 @@ const WORKSHOP_SLIDES = [
     src: "/images/workshop/workshop-018.jpeg",
     alt: "Aktivitas finishing dan quality control furnitur di workshop imejz furniture",
   },
+  {
+    src: "/images/workshop/workshop-019.jpg",
+    alt: "Tim produksi imejz furniture berdiskusi dan memeriksa proses pengerjaan di workshop",
+  },
 ];
 
 const TENTANG_HERO_SLIDES = [

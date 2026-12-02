@@ -410,6 +410,16 @@ export const livingProducts: ProductItem[] = [
     image: "/images/custom/Custom-019.jpg",
     swatches: [WOOD_SWATCHES.oakMuda, WOOD_SWATCHES.birch],
   },
+  {
+    id: "living-dining-panel-kuningan",
+    name: "Set Meja Makan & Panel Dinding Aksen Kuningan",
+    category: "living",
+    dimensions: "240 × 110 × 76 cm",
+    description:
+      "Meja makan kayu walnut dengan list kuningan elegan, kursi berlapis kain krem, serta wall panel geometris biru-krem.",
+    image: "/images/living/Livingroom-030.jpg",
+    swatches: [WOOD_SWATCHES.walnutTua, WOOD_SWATCHES.jatiMedium],
+  },
 ];
 
 /**
