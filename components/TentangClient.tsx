@@ -309,8 +309,8 @@ export function TentangClient() {
               <p className="text-xs font-bold tracking-[0.22em] text-[#D9BC9A] uppercase">
                 Tentang imejz furniture
               </p>
-              <h1 className="mt-4 text-[clamp(2.25rem,1.4rem+2.8vw,3.75rem)] font-extrabold leading-[1.08] tracking-tight text-[#FAF8F5]">
-                Keahlian Kayu Hangat untuk Ruang yang Bermakna.
+              <h1 className="mt-4 text-[clamp(2rem,1.35rem+2.4vw,3.35rem)] font-extrabold leading-[1.08] tracking-tight text-[#FAF8F5]">
+                Keahlian Custom Kitchen Set, Mebel &amp; Interior Kayu Bermakna.
               </h1>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-[#E5D7C6] sm:text-lg">
                 Sejak lebih dari dua dekade lalu, imejz furniture tumbuh dari

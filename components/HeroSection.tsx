@@ -260,8 +260,8 @@ export function HeroSection() {
       {/* Konten Teks & Tombol Sisi Kiri (z-10) */}
       <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 items-center px-6 py-10 sm:px-10 lg:px-12 lg:py-0">
         <div className="w-full max-w-xl lg:w-[50%]">
-          <h1 className="text-[clamp(2.25rem,1.5rem+2.8vw,3.75rem)] font-extrabold leading-[1.08] tracking-tight text-[#3E2A1E]">
-            Ruang Custom, Nyaman untuk Hidup Anda.
+          <h1 className="text-[clamp(2rem,1.35rem+2.4vw,3.35rem)] font-extrabold leading-[1.08] tracking-tight text-[#3E2A1E]">
+            Custom Kitchen Set, Mebel &amp; Desain Interior Jakarta dan Tangerang.
           </h1>
           <p className="mt-5 max-w-md text-base leading-relaxed text-[#5C4B3F] sm:text-lg">
             Furnitur, interior, dan kitchen set custom yang dirancang pas untuk

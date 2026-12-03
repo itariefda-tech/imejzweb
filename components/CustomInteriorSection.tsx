@@ -95,7 +95,7 @@ export function CustomInteriorSection() {
                   >
                     <img
                       src={service.image}
-                      alt={service.title}
+                      alt={`${service.title} — ${service.subtitle} custom ImejZ Furniture`}
                       width={420}
                       height={262}
                       loading="lazy"

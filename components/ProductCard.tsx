@@ -65,7 +65,7 @@ export function ProductCard({
           <div className="aspect-[16/10] w-full overflow-hidden rounded-xl bg-[#F2ECE4]">
             <img
               src={product.image}
-              alt={product.name}
+              alt={`${product.name} — ${product.category} custom ImejZ Furniture`}
               width={320}
               height={200}
               loading="lazy"
@@ -91,7 +91,7 @@ export function ProductCard({
         <div className="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#F2ECE4]">
           <img
             src={product.image}
-            alt={product.name}
+            alt={`${product.name} — ${product.category} custom ImejZ Furniture`}
             width={320}
             height={240}
             loading="lazy"

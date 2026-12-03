@@ -122,7 +122,7 @@ export function PortfolioSection() {
                 >
                   <img
                     src={item.image}
-                    alt={`${item.title} — ${item.category}`}
+                    alt={`${item.title} — ${item.category} di ${item.location} karya ImejZ Furniture`}
                     width={320}
                     height={180}
                     loading="lazy"

@@ -10,10 +10,44 @@ const plusJakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const SITE_TITLE =
+  "ImejZ Furniture | Custom Kitchen Set, Mebel & Interior Jakarta dan Tangerang";
+const SITE_DESCRIPTION =
+  "Jasa pembuatan kitchen set, furnitur kayu, mebel, dan desain interior custom di Jakarta Barat dan Tangerang. Desain hangat, fungsional, dan presisi. Konsultasi & survei gratis.";
+
 export const metadata: Metadata = {
-  title: "imejz furniture | Furnitur, Mebel & Interior Custom Hangat",
-  description:
-    "Katalog furnitur kayu, kitchen set, office room, living room, bedroom, dan interior custom presisi dari imejz furniture. Desain hangat, fungsional, dan tahan lama.",
+  metadataBase: new URL("https://imejz-furniture.com"),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    url: "https://imejz-furniture.com/",
+    siteName: "ImejZ Furniture",
+    locale: "id_ID",
+    type: "website",
+  },
+};
+
+const furnitureStoreJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FurnitureStore",
+  name: "ImejZ Furniture",
+  url: "https://imejz-furniture.com/",
+  telephone: "+62-818-7321-72",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress:
+      "Jl. Parung Jaya No.57, RT.001/RW.003, Parung Jaya, Kec. Karang Tengah",
+    addressLocality: "Kota Tangerang",
+    addressRegion: "Banten",
+    postalCode: "15159",
+    addressCountry: "ID",
+  },
+  sameAs: ["https://www.instagram.com/imejz.furniture/"],
 };
 
 export default function RootLayout({
@@ -32,6 +66,12 @@ export default function RootLayout({
         </a>
         {children}
         <FloatingWhatsApp />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(furnitureStoreJsonLd),
+          }}
+        />
       </body>
     </html>
   );
