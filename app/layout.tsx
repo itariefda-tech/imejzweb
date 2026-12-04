@@ -30,6 +30,14 @@ export const metadata: Metadata = {
     locale: "id_ID",
     type: "website",
   },
+  icons: {
+    icon: [
+      { url: "/favicon-browser.png", sizes: "32x32", type: "image/png" },
+      { url: "/logo-google.png", sizes: "144x144", type: "image/png" },
+    ],
+    shortcut: "/favicon-browser.png",
+    apple: "/logo-google.png",
+  },
 };
 
 const furnitureStoreJsonLd = {
@@ -37,6 +45,8 @@ const furnitureStoreJsonLd = {
   "@type": "FurnitureStore",
   name: "ImejZ Furniture",
   url: "https://imejz-furniture.com/",
+  logo: "https://imejz-furniture.com/logo-google.png",
+  image: "https://imejz-furniture.com/logo-google.png",
   telephone: "+62-818-7321-72",
   address: {
     "@type": "PostalAddress",

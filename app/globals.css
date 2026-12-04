@@ -125,3 +125,71 @@
     animation: none;
   }
 }
+
+/* Cinematic Video Widget — Hero Floating Device Card */
+@keyframes imejz-widget-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+.cinematic-widget-shell {
+  opacity: 0;
+  translate: 0 -36px;
+  scale: 0.98;
+  transition:
+    opacity 650ms cubic-bezier(0.22, 1, 0.36, 1),
+    translate 650ms cubic-bezier(0.22, 1, 0.36, 1),
+    scale 650ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, translate, scale;
+}
+
+.cinematic-widget-shell.is-visible {
+  opacity: 1;
+  translate: 0 0;
+  scale: 1;
+}
+
+.cinematic-widget-shell.is-fading-out {
+  opacity: 0;
+  translate: 64px 0;
+  scale: 0.86;
+  pointer-events: none;
+}
+
+.cinematic-widget-float {
+  transform-style: preserve-3d;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cinematic-widget-shell.is-visible .cinematic-widget-float {
+    animation: imejz-widget-float 5.5s ease-in-out infinite;
+  }
+
+  .cinematic-widget-card-3d {
+    transform: perspective(1100px) rotateY(-4deg) rotateX(2deg);
+    transition: transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .cinematic-widget-card-3d:hover,
+  .cinematic-widget-card-3d:focus-within {
+    transform: perspective(1100px) rotateY(0deg) rotateX(0deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-widget-shell {
+    translate: 0 0;
+    scale: 1;
+    transition: opacity 150ms ease-out;
+  }
+
+  .cinematic-widget-shell.is-fading-out {
+    translate: 0 0;
+    scale: 1;
+  }
+}

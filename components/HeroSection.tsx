@@ -1,7 +1,8 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { ArrowRight } from "lucide-react";
+import { CinematicVideoWidget } from "./CinematicVideoWidget";
 
 const HERO_SLIDES = [
   {
@@ -205,6 +206,7 @@ function HeroBlueprintSvg() {
 
 export function HeroSection() {
   const [activeIndex, setActiveIndex] = useState(0);
+  const heroRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -216,7 +218,8 @@ export function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-[680px] w-full flex-col overflow-hidden bg-[#FAF8F5] lg:h-[calc(100dvh-6.35rem)] lg:flex-row lg:items-center"
+      ref={heroRef}
+      className="relative flex min-h-[680px] w-full flex-col overflow-hidden bg-[#FAF8F5] lg:min-h-[calc(100dvh-6.35rem)] lg:flex-row lg:items-start"
     >
       {/* Latar blok cream vertikal halus di sisi kiri (meniru panel krem 01-hero-terang.jpg) */}
       <div
@@ -257,18 +260,18 @@ export function HeroSection() {
       {/* Dekorasi Garis Tipis & Blueprint (z-5, di atas gradasi namun di bawah teks) */}
       <HeroBlueprintSvg />
 
-      {/* Konten Teks & Tombol Sisi Kiri (z-10) */}
-      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 items-center px-6 py-10 sm:px-10 lg:px-12 lg:py-0">
+      {/* Konten Teks, Tombol & Cinematic Video Widget Sisi Kiri (z-10) */}
+      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 items-start px-6 pt-8 pb-10 sm:px-10 lg:px-12 lg:pt-10 lg:pb-12 xl:pt-14">
         <div className="w-full max-w-xl lg:w-[50%]">
           <h1 className="text-[clamp(2rem,1.35rem+2.4vw,3.35rem)] font-extrabold leading-[1.08] tracking-tight text-[#3E2A1E]">
             Custom Kitchen Set, Mebel &amp; Desain Interior Jakarta dan Tangerang.
           </h1>
-          <p className="mt-5 max-w-md text-base leading-relaxed text-[#5C4B3F] sm:text-lg">
+          <p className="mt-4 max-w-md text-base leading-relaxed text-[#5C4B3F] sm:text-lg">
             Furnitur, interior, dan kitchen set custom yang dirancang pas untuk
             rumah dan kebutuhan sehari-hari Anda.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-6">
+          <div className="mt-6 flex flex-wrap items-center gap-6">
             <a
               href="#portofolio"
               className="inline-flex min-h-12 items-center justify-center rounded-md bg-[#9E6B43] px-7 py-3 text-sm font-bold text-[#FAF8F5] shadow-sm transition-colors hover:bg-[#3E2A1E]"
@@ -283,6 +286,12 @@ export function HeroSection() {
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>
+
+          {/* Cinematic Video Widget tepat di bawah teks & tombol */}
+          <CinematicVideoWidget
+            heroRef={heroRef}
+            className="mt-6 w-full max-w-[340px] sm:max-w-[380px] lg:mt-7 lg:max-w-[360px] xl:max-w-[400px]"
+          />
         </div>
       </div>
     </section>
