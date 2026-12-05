@@ -17,6 +17,7 @@ import { PortfolioSection } from "./PortfolioSection";
 import { FaqSection } from "./FaqSection";
 import { ContactFooterSection } from "./ContactFooterSection";
 import { ProductDetailModal } from "./ProductDetailModal";
+import { HomeFloatingSectionNav } from "./HomeFloatingSectionNav";
 
 export function LandingPageClient() {
   const [selectedProduct, setSelectedProduct] = useState<ProductItem | null>(
@@ -105,6 +106,9 @@ export function LandingPageClient() {
         product={selectedProduct}
         onClose={() => setSelectedProduct(null)}
       />
+
+      {/* Navigasi Ikon Vertikal Floating Khusus Halaman Beranda */}
+      <HomeFloatingSectionNav />
     </div>
   );
 }

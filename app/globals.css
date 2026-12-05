@@ -193,3 +193,50 @@
     scale: 1;
   }
 }
+
+/* Carousel Postingan Portrait Instagram Workshop ImejZ */
+.workshop-ig-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+
+.workshop-ig-track::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .workshop-ig-track {
+    scroll-behavior: smooth;
+  }
+}
+
+.workshop-ig-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+}
+
+/* Efek shimmer lembut menyapu penuh dari atas ke bawah panel kayu gelap */
+@keyframes imejz-nav-shimmer {
+  0% {
+    transform: translate3d(0, -100%, 0);
+  }
+  55%,
+  100% {
+    transform: translate3d(0, 100%, 0);
+  }
+}
+
+.floating-wood-shimmer {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .floating-wood-shimmer {
+    opacity: 1;
+    animation: imejz-nav-shimmer 4.5s ease-in-out infinite;
+    will-change: transform;
+  }
+}
