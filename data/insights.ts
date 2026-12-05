@@ -359,6 +359,168 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
       },
     ],
   },
+  {
+    slug: "persiapan-sebelum-survei-kitchen-set-dan-wardrobe-custom",
+    title:
+      "7 Hal yang Perlu Disiapkan Sebelum Survei Lokasi Kitchen Set & Wardrobe Custom",
+    metaTitle:
+      "7 Persiapan Sebelum Survei Kitchen Set & Wardrobe Custom | ImejZ",
+    metaDescription:
+      "Panduan praktis sebelum tim survei kitchen set dan lemari custom datang ke rumah Anda di Tangerang, Jakarta Barat, Puri Indah, Kembangan, atau BSD agar desain cepat tepat.",
+    excerpt:
+      "Survei lokasi gratis jauh lebih efektif jika Anda sudah menyiapkan daftar elektronik dapur, titik keran air, hingga referensi warna kayu. Simak 7 checklist pentingnya.",
+    category: "Kitchen Set",
+    publishedAt: "2026-12-05",
+    updatedAt: "2026-12-06",
+    readingTimeMinutes: 5,
+    coverImage: "/images/kitchen/Kitchenset-025.webp",
+    coverAlt:
+      "Hasil pemasangan kitchen set custom presisi setelah survei lokasi di Tangerang & Jakarta Barat",
+    keywords: [
+      "survei kitchen set gratis",
+      "persiapan buat kitchen set custom",
+      "jasa kitchen set tangerang",
+      "custom kitchen set jakarta barat",
+      "wardrobe custom karang tengah",
+    ],
+    authorName: "Suparno & Tim Workshop ImejZ",
+    authorRole: "Founder & Kepala Produksi (20+ Tahun Pengalaman)",
+    relatedServiceHref: "/kitchen-set-tangerang-jakarta-barat/",
+    relatedServiceLabel: "Jadwalkan Survei Gratis Sekarang",
+    sections: [
+      {
+        id: "pentingnya-persiapan-survei",
+        heading: "Mengapa Persiapan Sebelum Survei Menghemat Waktu & Biaya?",
+        paragraphs: [
+          "Tahap survei dan pengukuran lapangan adalah fondasi dari proyek custom furniture yang presisi. Ketika ukuran peralatan dapur, posisi stopkontak, serta kebutuhan penyimpanan sudah dipetakan sejak awal, proses pembuatan gambar 3D dan penawaran harga bisa selesai lebih cepat tanpa revisi berulang.",
+          "Tim teknis ImejZ Furniture dari workshop Karang Tengah rutin melayani survei gratis untuk rumah tinggal, ruko, dan apartemen di Tangerang, Ciledug, BSD, Kembangan, Puri Indah, Meruya, Kebon Jeruk, dan seluruh Jabodetabek.",
+        ],
+      },
+      {
+        id: "daftar-elektronik-dapur",
+        heading: "1. Tentukan Daftar & Ukuran Peralatan Elektronik Dapur",
+        paragraphs: [
+          "Peralatan seperti kulkas, kompor tanam (built-in hob), cooker hood, oven tanam, microwave, hingga dispenser galon bawah membutuhkan rongga ukuran dan ventilasi panas yang spesifik.",
+        ],
+        bullets: [
+          "Catat dimensi atau tipe kulkas (1 pintu, 2 pintu, atau side-by-side) beserta ruang bukaan pintunya.",
+          "Informasikan ukuran lubang tanam kompor dan jenis cooker hood (sistem cerobong keluar atau resirkulasi filter).",
+          "Siapkan rencana posisi magic com, air fryer, atau coffee maker agar disediakan rak tarik atau stopkontak khusus.",
+        ],
+      },
+      {
+        id: "titik-air-listrik-plumbing",
+        heading: "2. Pastikan Titik Pipa Air, Pembuangan & Stopkontak",
+        paragraphs: [
+          "Memindahkan jalur pipa air kotor atau stopkontak setelah kabinet terpasang akan memakan biaya tukang sipil tambahan. Saat survei lokasi, tim kami akan memeriksa kesesuaian titik keran bak cuci piring (sink), saluran buang floor drain, dan tinggi stopkontak backsplash.",
+        ],
+      },
+      {
+        id: "referensi-warna-dan-budget",
+        heading: "3. Kumpulkan Referensi Gaya, Warna Kayu & Kisaran Anggaran",
+        paragraphs: [
+          "Menyiapkan 2–3 foto inspirasi membantu desainer menangkap selera Anda—apakah cenderung hangat dengan serat kayu oak/jati, minimalis modern matte, atau semi-klasik dengan profil pintu Cat Duco.",
+        ],
+        bullets: [
+          "Siapkan kisaran budget proyek agar tim dapat merekomendasikan kombinasi material terbaik (misal Multiplek Meranti + HPL atau PVC Board anti rayap).",
+          "Pastikan akses masuk barang di perumahan atau surat izin kerja (fit-out) jika lokasi berada di apartemen Jakarta Barat atau Tangerang.",
+        ],
+        tip: "Saat kunjungan survei gratis dari ImejZ Furniture, tim kami selalu membawa sampel fisik multiplek 18 mm, blokmin, PVC board, dan katalog HPL sehingga Anda bisa membandingkan langsung di bawah pencahayaan rumah Anda.",
+      },
+    ],
+    faqs: [
+      {
+        question:
+          "Kapan waktu terbaik memesan kitchen set saat rumah masih direnovasi?",
+        answer:
+          "Waktu paling ideal adalah setelah pekerjaan acian dinding, keramik lantai, serta jalur pipa air dan listrik selesai 100% agar ukuran kabinet yang diukur tidak berubah lagi.",
+      },
+      {
+        question:
+          "Apakah jadwal survei bisa dilakukan di hari Sabtu?",
+        answer:
+          "Bisa. Workshop dan tim survei kami beroperasi Senin hingga Sabtu pukul 09.00–17.00 WIB, dengan perjanjian jadwal terlebih dahulu via WhatsApp 0818732172.",
+      },
+    ],
+  },
+  {
+    slug: "tips-menata-backdrop-tv-dan-ruang-kerja-minimalis",
+    title:
+      "Tips Menata Backdrop TV, Jalur Kabel & Ruang Kerja Minimalis di Rumah dan Kantor",
+    metaTitle:
+      "Tips Desain Backdrop TV & Ruang Kerja Minimalis Custom | ImejZ Furniture",
+    metaDescription:
+      "Cara merancang backdrop TV gantung tanpa kabel berantakan sekaligus menyatukan meja kerja ergonomis di rumah atau kantor untuk area Tangerang & Jakarta Barat.",
+    excerpt:
+      "Ruang keluarga dan area kerja di rumah sering tampak semrawut karena kabel TV, router, dan charger. Pelajari trik desain backdrop TV custom dan workstation rapi.",
+    category: "Wardrobe & Ruang",
+    publishedAt: "2026-12-06",
+    updatedAt: "2026-12-06",
+    readingTimeMinutes: 5,
+    coverImage: "/images/office/Officeroom_018.webp",
+    coverAlt:
+      "Desain ruang kerja, rak partisi, dan kabinet custom rapi karya ImejZ Furniture",
+    keywords: [
+      "backdrop tv minimalis custom",
+      "kabinet tv karang tengah",
+      "furnitur kantor custom tangerang",
+      "meja kerja ergonomis jakarta barat",
+      "desain interior jabodetabek",
+    ],
+    authorName: "Suparno & Tim Workshop ImejZ",
+    authorRole: "Founder & Kepala Produksi (20+ Tahun Pengalaman)",
+    relatedServiceHref: "/furnitur-kantor-interior-custom/",
+    relatedServiceLabel: "Lihat Katalog Furnitur Kantor & Kabinet TV Custom",
+    sections: [
+      {
+        id: "masalah-kabel-ruang-keluarga",
+        heading: "Mengatasi Kabel Berantakan dengan Backdrop TV Custom",
+        paragraphs: [
+          "TV layar lebar, set-top box, konsol game, soundbar, hingga router Wi-Fi sering menghasilkan gulungan kabel yang merusak estetika ruang tamu atau ruang keluarga.",
+          "Solusi paling efektif pada hunian modern di Tangerang dan Jakarta Barat adalah memasang panel backdrop TV custom berjarak 4–6 cm dari dinding asli (sistem rongga rangka belakang) sehingga seluruh kabel listrik dan HDMI tersembunyi rapi dari stopkontak menuju unit TV.",
+        ],
+      },
+      {
+        id: "proporsi-ukuran-backdrop-tv",
+        heading: "Proporsi Ukuran Kabinet TV & Jarak Pandang Ideal",
+        paragraphs: [
+          "Agar backdrop TV nyaman dipandang dan tidak membuat ruangan terasa sempit, ikuti panduan proporsi berikut:",
+        ],
+        bullets: [
+          "Lebar Kabinet Bawah (Credenza): Buat minimal 30–40 cm lebih lebar di sisi kiri dan kanan dibanding lebar fisik TV agar tampak seimbang.",
+          "Tinggi Pusat Layar TV: Posisikan bagian tengah layar sejajar pandangan mata saat duduk di sofa (sekitar 95–110 cm dari lantai).",
+          "Model Credenza Melayang (Floating): Menggantung kabinet 20–25 cm di atas lantai memberi kesan ruangan lebih luas dan memudahkan robot vacuum atau sapu membersihkan kolong.",
+        ],
+      },
+      {
+        id: "menyatukan-meja-kerja-ergonomis",
+        heading: "Menyatukan Meja Kerja Ergonomis & Partisi Kantor Custom",
+        paragraphs: [
+          "Untuk konsep work-from-home maupun ruang kantor ruko, meja kerja custom dapat dibuat menyambung dengan rak arsip atau partisi kisi kayu vertikal sebagai pembatas visual yang hangat tanpa menutup cahaya ruangan.",
+        ],
+        bullets: [
+          "Tinggi Meja Kerja Ideal: 72–75 cm dengan kedalaman permukaan minimal 60 cm untuk kenyamanan jarak monitor dan pergelangan tangan.",
+          "Grommet & Tray Kabel Bawah Meja: Wajib disertakan agar kabel monitor, PC, dan adaptor laptop tidak menjuntai ke lantai.",
+          "Pencahayaan Aksen LED: Tambahkan LED strip warm white (3000K) di balik kisi panel backdrop atau ambalan rak buku untuk suasana kerja yang fokus namun nyaman.",
+        ],
+        tip: "Seluruh modul backdrop TV, credenza, meja kerja, dan partisi ruangan di ImejZ Furniture dapat dibuat menggunakan warna HPL yang seragam dengan kitchen set atau wardrobe Anda agar interior satu rumah terlihat menyatu.",
+      },
+    ],
+    faqs: [
+      {
+        question:
+          "Apakah dinding partisi gipsum kuat menahan backdrop TV gantung?",
+        answer:
+          "Bisa dengan teknik penguatan rangka (hollow/holo tambahan atau penopang langsung dari lantai/credenza bawah). Saat survei lokasi, tim kami mengecek jenis dinding rumah Anda untuk menentukan konstruksi paling aman.",
+      },
+      {
+        question:
+          "Apakah ImejZ Furniture menerima pesanan meja kerja kantor dalam jumlah beberapa unit sekaligus?",
+        answer:
+          "Ya, kami melayani pembuatan workstation, meja meeting, rak arsip, dan backdrop resepsionis baik untuk ruang kerja pribadi di rumah maupun kantor dan klinik di area Tangerang, Jakarta Barat, dan Jabodetabek.",
+      },
+    ],
+  },
 ];
 
 export function getInsightBySlug(slug: string): InsightArticle | undefined {

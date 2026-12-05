@@ -9,6 +9,7 @@ type Variant =
   | "custom"
   | "portfolio"
   | "whyme"
+  | "faq"
   | "contact";
 
 interface BlueprintDecorationsProps {
@@ -393,6 +394,36 @@ export function BlueprintDecorations({
                 strokeWidth="1"
               />
             ))}
+          </svg>
+        </>
+      )}
+
+      {variant === "faq" && (
+        <>
+          {/* Siluet sketsa kabinet & garis dimensi arsitektural */}
+          <svg
+            className="hidden md:block absolute bottom-6 left-8 h-64 w-64"
+            viewBox="0 0 260 260"
+            fill="none"
+          >
+            <rect x="20" y="30" width="190" height="85" stroke={strokeColor} strokeWidth="1.2" />
+            <line x1="83" y1="30" x2="83" y2="115" stroke={strokeColor} strokeWidth="1" />
+            <line x1="146" y1="30" x2="146" y2="115" stroke={strokeColor} strokeWidth="1" />
+            <rect x="20" y="145" width="190" height="90" stroke={strokeColor} strokeWidth="1.2" />
+            <line x1="115" y1="145" x2="115" y2="235" stroke={strokeColor} strokeWidth="1" />
+            <line x1="226" y1="30" x2="226" y2="235" stroke={accentStroke} strokeWidth="1" />
+            <line x1="220" y1="30" x2="232" y2="30" stroke={accentStroke} strokeWidth="1" />
+            <line x1="220" y1="235" x2="232" y2="235" stroke={accentStroke} strokeWidth="1" />
+          </svg>
+          <svg
+            className="hidden md:block absolute top-12 right-10 h-64 w-64"
+            viewBox="0 0 260 260"
+            fill="none"
+          >
+            <circle cx="155" cy="105" r="78" stroke={accentStroke} strokeWidth="1.1" strokeDasharray="5 5" />
+            <path d="M55 215 H235" stroke={strokeColor} strokeWidth="1.2" />
+            <path d="M85 185 L155 105 L215 165" stroke={strokeColor} strokeWidth="1.1" />
+            <circle cx="155" cy="105" r="5" stroke={strokeColor} strokeWidth="1.2" />
           </svg>
         </>
       )}

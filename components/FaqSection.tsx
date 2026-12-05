@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { FAQ_ITEMS } from "@/data/faq";
+import { BlueprintDecorations } from "./BlueprintDecorations";
 
 export function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
@@ -11,27 +12,43 @@ export function FaqSection() {
     <section
       id="faq"
       aria-labelledby="faq-heading"
-      className="relative bg-[#FAF8F5] py-14 text-[#3E2A1E] lg:py-16"
+      className="relative flex min-h-[calc(100dvh-6.35rem)] flex-col justify-center overflow-hidden bg-[#FAF8F5] py-10 text-[#3E2A1E] lg:py-12"
     >
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center">
+      {/* Background Image dengan opacity 70% + gradasi halus agar teks tetap kontras */}
+      <img
+        src="/images/kitchen/Kitchenset-029.webp"
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+        className="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover opacity-70"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-0 bg-gradient-to-b from-[#FAF8F5]/75 via-[#FAF8F5]/55 to-[#FAF8F5]/80"
+      />
+
+      {/* Dekorasi Siluet Garis Arsitektural */}
+      <BlueprintDecorations variant="faq" tone="light" />
+
+      <div className="relative z-10 mx-auto w-full max-w-4xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-2xl rounded-2xl border border-[#3E2A1E]/10 bg-[#FAF8F5]/82 px-5 py-4 text-center shadow-xs backdrop-blur-xs sm:px-8 sm:py-5">
           <p className="text-xs font-bold tracking-widest text-[#9E6B43] uppercase">
             Informasi &amp; Pertanyaan Umum
           </p>
           <h2
             id="faq-heading"
-            className="mt-2 text-[clamp(1.75rem,1.2rem+1.8vw,2.45rem)] font-extrabold leading-tight tracking-tight text-[#3E2A1E]"
+            className="mt-1.5 text-[clamp(1.65rem,1.15rem+1.7vw,2.35rem)] font-extrabold leading-tight tracking-tight text-[#3E2A1E]"
           >
             Pertanyaan Seputar Custom Kitchen Set &amp; Mebel
           </h2>
-          <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-[#6E5D52] sm:text-base">
+          <p className="mx-auto mt-2.5 max-w-2xl text-sm leading-relaxed text-[#5C4B3F] sm:text-base">
             Temukan informasi lengkap mengenai estimasi harga, pilihan material,
             jangkauan survei di Tangerang &amp; Jakarta Barat, hingga proses
             pemasangan furnitur custom Anda.
           </p>
         </div>
 
-        <div className="mt-9 space-y-3">
+        <div className="mt-6 space-y-2.5">
           {FAQ_ITEMS.map((item, idx) => {
             const isOpen = openIndex === idx;
             const panelId = `faq-panel-${idx}`;
@@ -40,7 +57,7 @@ export function FaqSection() {
             return (
               <div
                 key={item.question}
-                className="overflow-hidden rounded-2xl border border-[#3E2A1E]/12 bg-[#F2ECE4]/55 transition-colors hover:border-[#9E6B43]/35"
+                className="overflow-hidden rounded-2xl border border-[#3E2A1E]/14 bg-[#FAF8F5]/90 shadow-xs backdrop-blur-sm transition-colors hover:border-[#9E6B43]/45"
               >
                 <h3 className="m-0">
                   <button
@@ -49,7 +66,7 @@ export function FaqSection() {
                     aria-expanded={isOpen}
                     aria-controls={panelId}
                     onClick={() => setOpenIndex(isOpen ? null : idx)}
-                    className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-bold text-[#3E2A1E] transition-colors hover:text-[#9E6B43] sm:px-6 sm:py-5 sm:text-base"
+                    className="flex w-full items-center justify-between gap-4 px-5 py-3.5 text-left text-sm font-bold text-[#3E2A1E] transition-colors hover:text-[#9E6B43] sm:px-6 sm:py-4 sm:text-base"
                   >
                     <span>{item.question}</span>
                     <ChevronDown
@@ -65,7 +82,7 @@ export function FaqSection() {
                   role="region"
                   aria-labelledby={buttonId}
                   hidden={!isOpen}
-                  className="border-t border-[#3E2A1E]/10 bg-[#FAF8F5]/80 px-5 py-4 text-sm leading-relaxed text-[#5C4B3F] sm:px-6"
+                  className="border-t border-[#3E2A1E]/10 bg-white/85 px-5 py-3.5 text-sm leading-relaxed text-[#5C4B3F] sm:px-6"
                 >
                   {item.answer}
                 </div>
