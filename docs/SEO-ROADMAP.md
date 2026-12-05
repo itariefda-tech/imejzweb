@@ -77,6 +77,7 @@ Dokumen ini menjadi panduan eksekusi bertahap (*point by point*) untuk memperkua
 - [ ] **5.2 Sinkronisasi Google Search Console & Google Business Profile (Non-Kode / Operasional):**
   - Submit `https://imejz-furniture.com/sitemap.xml` di Google Search Console dan pantau laporan *Search Queries* & *Core Web Vitals*.
   - Update profil GBP *Imejz furniture office* (foto proyek berkala, kategori layanan konsisten, dan ajakan review klien dengan penyebutan kota/area proyek).
+  - Panduan checklist lengkap operasional di luar website tersedia di [SEO-OFFPAGE-STRATEGY.md](file:///d:/Github/imejzweb/docs/SEO-OFFPAGE-STRATEGY.md).
 
 ---
 
