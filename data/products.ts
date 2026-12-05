@@ -50,7 +50,7 @@ export const officeProducts: ProductItem[] = [
     dimensions: "180 × 80 × 75 cm",
     description:
       "Meja kerja eksekutif dengan dua laci pedestal penuh, jalur kabel tersembunyi, dan permukaan kayu oak tahan gores.",
-    image: "/images/office/Officeroom_016.jpeg",
+    image: "/images/office/Officeroom_016.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -64,7 +64,7 @@ export const officeProducts: ProductItem[] = [
     dimensions: "120 × 35 × 180 cm",
     description:
       "Sistem rak terbuka built-in dengan pencahayaan LED hangat dan kabinet penyimpanan bawah yang rapi.",
-    image: "/images/office/Officeroom_020.jpeg",
+    image: "/images/office/Officeroom_020.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -78,7 +78,7 @@ export const officeProducts: ProductItem[] = [
     dimensions: "240 × 110 × 75 cm",
     description:
       "Meja rapat berkapasitas 6–8 orang dengan grommet power outlet terintegrasi di bagian tengah.",
-    image: "/images/office/Officeroom_015.jpeg",
+    image: "/images/office/Officeroom_015.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -92,7 +92,7 @@ export const officeProducts: ProductItem[] = [
     dimensions: "140 × 65 × 74 cm",
     description:
       "Desain minimalis ramping dengan kabinet gantung dan pencahayaan kerja di bawah rak untuk ruang kerja nyaman.",
-    image: "/images/bedroom/Bedroom_018.jpeg",
+    image: "/images/bedroom/Bedroom_018.webp",
     swatches: [WOOD_SWATCHES.birch, WOOD_SWATCHES.oakMuda],
   },
   {
@@ -102,7 +102,7 @@ export const officeProducts: ProductItem[] = [
     dimensions: "150 × 45 × 75 cm",
     description:
       "Penyimpanan dokumen dan perlengkapan kantor dengan engsel soft-close serta rak pajang ber-LED.",
-    image: "/images/living/Livingroom_015.jpeg",
+    image: "/images/living/Livingroom_015.webp",
     swatches: [WOOD_SWATCHES.jatiMedium, WOOD_SWATCHES.walnutTua],
   },
   {
@@ -112,7 +112,7 @@ export const officeProducts: ProductItem[] = [
     dimensions: "160 × 140 × 75 cm",
     description:
       "Memaksimalkan sudut ruangan dengan area kerja ganda dan laci arsip terintegrasi.",
-    image: "/images/office/Officeroom_020.jpeg",
+    image: "/images/office/Officeroom_020.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -126,7 +126,7 @@ export const officeProducts: ProductItem[] = [
     dimensions: "120 × 18 × 210 cm",
     description:
       "Penyekat ruang kerja kisi kayu solid dengan planter box yang menjaga privasi tanpa menghalangi cahaya.",
-    image: "/images/office/Officeroom_018.jpeg",
+    image: "/images/office/Officeroom_018.webp",
     swatches: [WOOD_SWATCHES.oakMuda, WOOD_SWATCHES.teakKlasik],
   },
   {
@@ -136,7 +136,7 @@ export const officeProducts: ProductItem[] = [
     dimensions: "100 × 40 × 210 cm",
     description:
       "Panel dinding ruang rapat lengkap dengan rak kaca display dan pencahayaan LED ambient.",
-    image: "/images/office/Officeroom_017.jpeg",
+    image: "/images/office/Officeroom_017.webp",
     swatches: [WOOD_SWATCHES.jatiMedium, WOOD_SWATCHES.walnutTua],
   },
   {
@@ -146,7 +146,7 @@ export const officeProducts: ProductItem[] = [
     dimensions: "200 × 70 × 105 cm",
     description:
       "Konter dan panel penerima tamu dengan kisi dekoratif laser-cut dan lapisan kayu hangat.",
-    image: "/images/custom/Custom-017.jpg",
+    image: "/images/custom/Custom-017.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -160,7 +160,7 @@ export const officeProducts: ProductItem[] = [
     dimensions: "120 × 35 × 220 cm",
     description:
       "Rangkaian partisi kisi kayu untuk pembatas lorong kantor dan area kerja terbuka.",
-    image: "/images/office/Officeroom_021.jpeg",
+    image: "/images/office/Officeroom_021.webp",
     swatches: [WOOD_SWATCHES.birch, WOOD_SWATCHES.oakMuda],
   },
 ];
@@ -177,7 +177,7 @@ export const kitchenProducts: ProductItem[] = [
     dimensions: "Custom sesuai ukuran dapur",
     description:
       "Kabinet atas-bawah berlapis HPL serat oak tahan lembap dengan top table solid surface anti noda.",
-    image: "/images/kitchen/Kitchenset-025.jpeg",
+    image: "/images/kitchen/Kitchenset-025.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -191,7 +191,7 @@ export const kitchenProducts: ProductItem[] = [
     dimensions: "160 × 80 × 90 cm",
     description:
       "Kitchen island fluted kayu dengan top table marmer dan lemari pajang kaca berpencahayaan LED hangat.",
-    image: "/images/kitchen/Kitchenset-030.jpg",
+    image: "/images/kitchen/Kitchenset-030.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -205,7 +205,7 @@ export const kitchenProducts: ProductItem[] = [
     dimensions: "280 × 180 × 240 cm",
     description:
       "Tata letak L-shape efisien dengan kabinet atas kaca berbingkai hitam dan backsplash kayu hangat.",
-    image: "/images/kitchen/Kitchenset_015.jpeg",
+    image: "/images/kitchen/Kitchenset_015.webp",
     swatches: [
       WOOD_SWATCHES.birch,
       WOOD_SWATCHES.oakMuda,
@@ -219,7 +219,7 @@ export const kitchenProducts: ProductItem[] = [
     dimensions: "240 × 160 × 90 cm",
     description:
       "Dapur L-shape kayu gelap dengan top table marmer putih, coffee corner, dan lampu gantung hangat.",
-    image: "/images/kitchen/Kitchenset-026.jpg",
+    image: "/images/kitchen/Kitchenset-026.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -233,7 +233,7 @@ export const kitchenProducts: ProductItem[] = [
     dimensions: "220 × 60 × 240 cm",
     description:
       "Kabinet pantry penuh berpintu fluted krem dengan backsplash marmer dan rak display LED.",
-    image: "/images/kitchen/Kitchenset-029.jpg",
+    image: "/images/kitchen/Kitchenset-029.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -247,7 +247,7 @@ export const kitchenProducts: ProductItem[] = [
     dimensions: "Custom sesuai ukuran dapur",
     description:
       "Dapur bersih dengan kabinet pantry tertutup penuh, backsplash marmer, dan pencahayaan LED.",
-    image: "/images/kitchen/Kitchenset-029.jpg",
+    image: "/images/kitchen/Kitchenset-029.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -261,7 +261,7 @@ export const kitchenProducts: ProductItem[] = [
     dimensions: "220 × 60 × 220 cm",
     description:
       "Kitchen set L-shape dengan kabinet atas kaca aluminium hitam dan meja persiapan luas.",
-    image: "/images/kitchen/Kitchenset_015.jpeg",
+    image: "/images/kitchen/Kitchenset_015.webp",
     swatches: [WOOD_SWATCHES.jatiMedium, WOOD_SWATCHES.teakKlasik],
   },
   {
@@ -271,7 +271,7 @@ export const kitchenProducts: ProductItem[] = [
     dimensions: "240 × 160 × 90 cm",
     description:
       "Sudut dapur dan coffee bar elegan dengan top table marmer putih serta lampu gantung hangat.",
-    image: "/images/kitchen/Kitchenset-026.jpg",
+    image: "/images/kitchen/Kitchenset-026.webp",
     swatches: [WOOD_SWATCHES.birch, WOOD_SWATCHES.oakMuda],
   },
   {
@@ -281,7 +281,7 @@ export const kitchenProducts: ProductItem[] = [
     dimensions: "200 × 60 × 220 cm",
     description:
       "Kitchen set satu garis dengan wastafel tanam dan pencahayaan kerja di bawah kabinet atas.",
-    image: "/images/kitchen/Kitchenset-025.jpeg",
+    image: "/images/kitchen/Kitchenset-025.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -295,7 +295,7 @@ export const kitchenProducts: ProductItem[] = [
     dimensions: "Custom sesuai ruang",
     description:
       "Desain dapur elegan dengan island bar dua kursi dan kabinet kaca ber-LED.",
-    image: "/images/kitchen/Kitchenset-030.jpg",
+    image: "/images/kitchen/Kitchenset-030.webp",
     swatches: [WOOD_SWATCHES.birch, WOOD_SWATCHES.oakMuda],
   },
 ];
@@ -311,7 +311,7 @@ export const livingProducts: ProductItem[] = [
     dimensions: "240 × 40 × 210 cm",
     description:
       "Kabinet penyimpanan ruang keluarga dengan rak terbuka berpencahayaan LED hangat dan pintu bawah penuh.",
-    image: "/images/living/Livingroom_015.jpeg",
+    image: "/images/living/Livingroom_015.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -325,7 +325,7 @@ export const livingProducts: ProductItem[] = [
     dimensions: "Custom sesuai luas ruang",
     description:
       "Penataan ruang tamu dengan kursi rotan, meja kopi bundar, dan panel dinding kayu ber-LED.",
-    image: "/images/living/Livingroom-025.jpeg",
+    image: "/images/living/Livingroom-025.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -339,7 +339,7 @@ export const livingProducts: ProductItem[] = [
     dimensions: "Custom sesuai ruang",
     description:
       "Kombinasi meja marmer bundar, kursi berlengan, dan panel dinding kayu bertekstur hangat.",
-    image: "/images/living/Livingroom-029.jpg",
+    image: "/images/living/Livingroom-029.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -353,7 +353,7 @@ export const livingProducts: ProductItem[] = [
     dimensions: "Custom sesuai lebar dinding",
     description:
       "Bingkai panel dinding dekoratif dan lantai kayu hangat untuk koridor maupun ruang tamu.",
-    image: "/images/living/Livingroom_016.jpeg",
+    image: "/images/living/Livingroom_016.webp",
     swatches: [WOOD_SWATCHES.oakMuda, WOOD_SWATCHES.jatiMedium],
   },
   {
@@ -363,7 +363,7 @@ export const livingProducts: ProductItem[] = [
     dimensions: "Custom sesuai ruang",
     description:
       "Konsep ruang tunggu hangat dengan panel dinding kayu vertikal, lampu gantung, dan meja resepsionis marmer.",
-    image: "/images/living/Livingroom-026.jpeg",
+    image: "/images/living/Livingroom-026.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -377,7 +377,7 @@ export const livingProducts: ProductItem[] = [
     dimensions: "140 × 45 × 80 cm",
     description:
       "Kabinet konsol beraksen anyaman rotan dengan lampu dinding hangat untuk sudut ruang keluarga.",
-    image: "/images/living/Livingroom-027.jpeg",
+    image: "/images/living/Livingroom-027.webp",
     swatches: [WOOD_SWATCHES.jatiMedium, WOOD_SWATCHES.walnutTua],
   },
   {
@@ -387,7 +387,7 @@ export const livingProducts: ProductItem[] = [
     dimensions: "200 × 80 × 78 cm",
     description:
       "Set sofa panjang beraksen rotan dipadukan dengan cermin bundar dan meja samping minimalis.",
-    image: "/images/living/Livingroom-028.jpeg",
+    image: "/images/living/Livingroom-028.webp",
     swatches: [WOOD_SWATCHES.oakMuda, WOOD_SWATCHES.jatiMedium],
   },
   {
@@ -397,7 +397,7 @@ export const livingProducts: ProductItem[] = [
     dimensions: "120 × 45 × 85 cm",
     description:
       "Kabinet aksen ruang tamu dengan pintu metal perforated kuningan dan top table marmer putih.",
-    image: "/images/custom/Custom-015.jpg",
+    image: "/images/custom/Custom-015.webp",
     swatches: [WOOD_SWATCHES.walnutTua, WOOD_SWATCHES.jatiMedium],
   },
   {
@@ -407,7 +407,7 @@ export const livingProducts: ProductItem[] = [
     dimensions: "240 × 40 × 220 cm",
     description:
       "Rak dinding terbuka dengan pencahayaan LED hangat terintegrasi dan meja konsol kayu.",
-    image: "/images/custom/Custom-019.jpg",
+    image: "/images/custom/Custom-019.webp",
     swatches: [WOOD_SWATCHES.oakMuda, WOOD_SWATCHES.birch],
   },
   {
@@ -417,7 +417,7 @@ export const livingProducts: ProductItem[] = [
     dimensions: "240 × 110 × 76 cm",
     description:
       "Meja makan kayu walnut dengan list kuningan elegan, kursi berlapis kain krem, serta wall panel geometris biru-krem.",
-    image: "/images/living/Livingroom-030.jpg",
+    image: "/images/living/Livingroom-030.webp",
     swatches: [WOOD_SWATCHES.walnutTua, WOOD_SWATCHES.jatiMedium],
   },
 ];
@@ -433,7 +433,7 @@ export const bedroomProducts: ProductItem[] = [
     dimensions: "160 × 200 cm / 180 × 200 cm",
     description:
       "Penataan kamar tidur lengkap dengan panel headboard LED, nakas, rak pajang, dan backdrop TV.",
-    image: "/images/bedroom/Bedroom-025.jpg",
+    image: "/images/bedroom/Bedroom-025.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -447,7 +447,7 @@ export const bedroomProducts: ProductItem[] = [
     dimensions: "180 × 60 × 240 cm",
     description:
       "Lemari pakaian custom hingga plafon dengan pintu geser kaca tempered gelap dan pencahayaan LED.",
-    image: "/images/bedroom/Bedroom_017.jpeg",
+    image: "/images/bedroom/Bedroom_017.webp",
     swatches: [
       WOOD_SWATCHES.oakMuda,
       WOOD_SWATCHES.jatiMedium,
@@ -461,7 +461,7 @@ export const bedroomProducts: ProductItem[] = [
     dimensions: "Custom lebar dinding kamar",
     description:
       "Set kamar tidur lengkap dengan lemari built-in, meja rias cermin oval, dan nakas samping.",
-    image: "/images/bedroom/Bedroom_015.jpeg",
+    image: "/images/bedroom/Bedroom_015.webp",
     swatches: [WOOD_SWATCHES.oakMuda, WOOD_SWATCHES.walnutTua],
   },
   {
@@ -471,7 +471,7 @@ export const bedroomProducts: ProductItem[] = [
     dimensions: "220 × 60 × 260 cm",
     description:
       "Lemari pakaian built-in dua nada putih-kayu dengan cermin full-height untuk kesan kamar lebih luas.",
-    image: "/images/bedroom/Bedroom_016.jpeg",
+    image: "/images/bedroom/Bedroom_016.webp",
     swatches: [WOOD_SWATCHES.birch, WOOD_SWATCHES.oakMuda],
   },
   {
@@ -481,7 +481,7 @@ export const bedroomProducts: ProductItem[] = [
     dimensions: "140 × 55 × 240 cm",
     description:
       "Area kerja dan belajar terpadu di kamar tidur lengkap dengan kabinet atas dan rak terbuka ber-LED.",
-    image: "/images/bedroom/Bedroom_018.jpeg",
+    image: "/images/bedroom/Bedroom_018.webp",
     swatches: [WOOD_SWATCHES.birch, WOOD_SWATCHES.oakMuda],
   },
   {
@@ -491,7 +491,7 @@ export const bedroomProducts: ProductItem[] = [
     dimensions: "Custom lebar dinding",
     description:
       "Panel sandaran tempat tidur beraksen kisi kayu vertikal kiri-kanan dengan pencahayaan LED hangat.",
-    image: "/images/bedroom/Bedroom_019.jpeg",
+    image: "/images/bedroom/Bedroom_019.webp",
     swatches: [WOOD_SWATCHES.jatiMedium, WOOD_SWATCHES.walnutTua],
   },
   {
@@ -501,7 +501,7 @@ export const bedroomProducts: ProductItem[] = [
     dimensions: "300 × 240 cm",
     description:
       "Area ganti pakaian terbuka dengan rak pajang ber-LED hangat, gantungan ganda, dan cermin full-height.",
-    image: "/images/custom/Custom-019.jpg",
+    image: "/images/custom/Custom-019.webp",
     swatches: [WOOD_SWATCHES.oakMuda, WOOD_SWATCHES.birch],
   },
   {
@@ -511,7 +511,7 @@ export const bedroomProducts: ProductItem[] = [
     dimensions: "240 × 45 × 80 cm",
     description:
       "Kabinet gantung tinggi beraksen kisi ukiran kayu untuk memaksimalkan ruang penyimpanan di atas pintu kamar.",
-    image: "/images/custom/Custom-018.jpeg",
+    image: "/images/custom/Custom-018.webp",
     swatches: [WOOD_SWATCHES.birch, WOOD_SWATCHES.oakMuda],
   },
   {
@@ -521,7 +521,7 @@ export const bedroomProducts: ProductItem[] = [
     dimensions: "110 × 42 × 80 cm",
     description:
       "Kabinet penyimpanan serbaguna untuk kamar tidur utama dengan pintu perforated kuningan dan top marmer.",
-    image: "/images/custom/Custom-015.jpg",
+    image: "/images/custom/Custom-015.webp",
     swatches: [WOOD_SWATCHES.walnutTua, WOOD_SWATCHES.jatiMedium],
   },
 ];
@@ -536,7 +536,7 @@ export const customServices: CustomServiceItem[] = [
     subtitle: "Penataan Ruang Komersial & Hunian",
     description:
       "Konsep interior minimalis dengan rak display ber-LED, meja kasir kayu, dan cermin full-height.",
-    image: "/images/custom/Custom-019.jpg",
+    image: "/images/custom/Custom-019.webp",
     estimate: "Estimasi pengerjaan 14–21 hari kerja",
   },
   {
@@ -545,7 +545,7 @@ export const customServices: CustomServiceItem[] = [
     subtitle: "Detail Material Kombinasi",
     description:
       "Kabinet custom kombinasi kayu gelap, panel metal perforated kuningan, dan top table marmer.",
-    image: "/images/custom/Custom-015.jpg",
+    image: "/images/custom/Custom-015.webp",
     estimate: "Estimasi pengerjaan 14–21 hari kerja",
   },
   {
@@ -554,7 +554,7 @@ export const customServices: CustomServiceItem[] = [
     subtitle: "Dapur Ergonomis",
     description:
       "Perancangan dapur custom lengkap dengan survei ukuran di lokasi, desain 3D, dan instalasi rapi.",
-    image: "/images/kitchen/Kitchenset-030.jpg",
+    image: "/images/kitchen/Kitchenset-030.webp",
     estimate: "Estimasi pengerjaan 21–30 hari kerja",
   },
   {
@@ -572,7 +572,7 @@ export const customServices: CustomServiceItem[] = [
     subtitle: "Identitas Ruang Kantor",
     description:
       "Panel penerima tamu kombinasi kayu jati hangat dan ukiran motif geometris presisi CNC.",
-    image: "/images/custom/Custom-017.jpg",
+    image: "/images/custom/Custom-017.webp",
     estimate: "Estimasi pengerjaan 10–14 hari kerja",
   },
   {
@@ -581,7 +581,7 @@ export const customServices: CustomServiceItem[] = [
     subtitle: "Solusi Ruang Maksimal",
     description:
       "Memanfaatkan area dinding atas pintu sebagai kabinet penyimpanan tertutup dengan aksen kisi kayu.",
-    image: "/images/custom/Custom-018.jpeg",
+    image: "/images/custom/Custom-018.webp",
     estimate: "Estimasi pengerjaan 10–15 hari kerja",
   },
   {
@@ -590,7 +590,7 @@ export const customServices: CustomServiceItem[] = [
     subtitle: "Penyekat Ruang Alami",
     description:
       "Partisi kisi kayu vertikal lengkap dengan planter box tanaman untuk suasana ruang kerja segar.",
-    image: "/images/office/Officeroom_018.jpeg",
+    image: "/images/office/Officeroom_018.webp",
     estimate: "Estimasi pengerjaan 12–16 hari kerja",
   },
   {
@@ -599,7 +599,7 @@ export const customServices: CustomServiceItem[] = [
     subtitle: "Penyimpanan Presisi",
     description:
       "Lemari pakaian custom dari lantai ke plafon dengan pintu cermin full-height dan pencahayaan hangat.",
-    image: "/images/bedroom/Bedroom_016.jpeg",
+    image: "/images/bedroom/Bedroom_016.webp",
     estimate: "Estimasi pengerjaan 18–25 hari kerja",
   },
   {
@@ -608,7 +608,7 @@ export const customServices: CustomServiceItem[] = [
     subtitle: "Dapur Bersih Minimalis",
     description:
       "Kabinet pantry berpintu fluted krem dengan backsplash marmer dan rak display LED tersembunyi.",
-    image: "/images/kitchen/Kitchenset-029.jpg",
+    image: "/images/kitchen/Kitchenset-029.webp",
     estimate: "Estimasi pengerjaan 18–24 hari kerja",
   },
 ];

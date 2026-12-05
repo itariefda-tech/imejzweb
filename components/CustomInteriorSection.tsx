@@ -54,9 +54,11 @@ export function CustomInteriorSection() {
           <h2 className="text-[clamp(1.85rem,1.2rem+2.2vw,2.75rem)] font-extrabold leading-tight tracking-tight text-[#3E2A1E]">
             Custom Interior &amp; Solusi Ruang
           </h2>
-          <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-[#FAF8F5] sm:text-base">
-            Interior built-in, kitchen set, dan furnitur multifungsi yang
-            dirancang presisi untuk memaksimalkan setiap sudut rumah Anda.
+          <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-[#FAF8F5] sm:text-base">
+            Jasa desain interior dan pembuatan mebel custom mulai dari kitchen
+            set HPL &amp; multiplek, lemari pakaian wardrobe full plafon,
+            kabinet TV, hingga furnitur kantor untuk area Karang Tengah,
+            Tangerang, Jakarta Barat, dan Jabodetabek.
           </p>
           <div className="mt-6 flex justify-center">
             <a

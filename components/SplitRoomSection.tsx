@@ -38,8 +38,8 @@ export function SplitRoomSection({
   const isSolid = tone === "solid";
   const bgImage =
     variant === "living"
-      ? "/images/living/Livingroom-025.jpeg"
-      : "/images/bedroom/Bedroom_015.jpeg";
+      ? "/images/living/Livingroom-025.webp"
+      : "/images/bedroom/Bedroom_015.webp";
 
   const totalGroups = Math.max(1, Math.ceil(products.length / ITEMS_PER_GROUP));
   const [groupIndex, setGroupIndex] = useState(0);

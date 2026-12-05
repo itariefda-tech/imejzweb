@@ -1,6 +1,14 @@
 Options -MultiViews
 RewriteEngine On
 
+# Kecualikan validasi AutoSSL cPanel dari redirect
+RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+
+# Redirect kanonik paksa: HTTP -> HTTPS dan www -> non-www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.imejz-furniture\.com$ [NC]
+RewriteRule ^ https://imejz-furniture.com%{REQUEST_URI} [L,R=301]
+
 # Pastikan URL /tentang tanpa trailing slash mengarah ke /tentang/index.html
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
@@ -8,3 +16,25 @@ RewriteCond %{REQUEST_FILENAME}/index.html -f
 RewriteRule ^(.*)$ $1/index.html [L]
 
 ErrorDocument 404 /404.html
+
+# Kompresi Gzip untuk aset teks (HTML, CSS, JS, SVG, JSON, XML)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css
+  AddOutputFilterByType DEFLATE application/javascript application/x-javascript application/json application/xml
+  AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>
+
+# Browser caching untuk aset statis & HTML selalu fresh
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType video/mp4 "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>

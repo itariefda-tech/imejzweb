@@ -26,45 +26,45 @@ import { Footer } from "./Footer";
 
 const WORKSHOP_SLIDES = [
   {
-    src: "/images/workshop/workshop-015.jpeg",
+    src: "/images/workshop/workshop-015.webp",
     alt: "Suasana pengerjaan furnitur dan kabinet kayu di workshop imejz furniture",
   },
   {
-    src: "/images/workshop/workshop-016.jpeg",
+    src: "/images/workshop/workshop-016.webp",
     alt: "Proses produksi dan perakitan mebel custom di workshop imejz furniture",
   },
   {
-    src: "/images/workshop/workshop-017.jpeg",
+    src: "/images/workshop/workshop-017.webp",
     alt: "Detail pengerjaan material kayu presisi oleh tim imejz furniture",
   },
   {
-    src: "/images/workshop/workshop-018.jpeg",
+    src: "/images/workshop/workshop-018.webp",
     alt: "Aktivitas finishing dan quality control furnitur di workshop imejz furniture",
   },
   {
-    src: "/images/workshop/workshop-019.jpg",
+    src: "/images/workshop/workshop-019.webp",
     alt: "Tim produksi imejz furniture berdiskusi dan memeriksa proses pengerjaan di workshop",
   },
 ];
 
 const TENTANG_HERO_SLIDES = [
   {
-    src: "/images/bedroom/Bedroom_019.jpeg",
+    src: "/images/bedroom/Bedroom_019.webp",
     alt: "Detail panel kisi kayu hangat dan pencahayaan LED karya imejz furniture",
     caption: "Detail pengerjaan panel kisi kayu & pencahayaan ambient custom.",
   },
   {
-    src: "/images/office/Officeroom_018.jpeg",
+    src: "/images/office/Officeroom_018.webp",
     alt: "Partisi kisi kayu solid dengan planter box untuk ruang kantor modern",
     caption: "Partisi kisi kayu solid dengan presisi sambungan rapi.",
   },
   {
-    src: "/images/living/Livingroom_015.jpeg",
+    src: "/images/living/Livingroom_015.webp",
     alt: "Kabinet dan rak pajang kayu hangat dengan pencahayaan LED tersembunyi",
     caption: "Kabinet display kayu hangat dengan tata cahaya LED terintegrasi.",
   },
   {
-    src: "/images/bedroom/Bedroom_015.jpeg",
+    src: "/images/bedroom/Bedroom_015.webp",
     alt: "Set kamar tidur utama lengkap dengan lemari built-in dan meja rias",
     caption: "Penataan ruang tidur terpadu dari lantai hingga plafon.",
   },
@@ -409,7 +409,7 @@ export function TentangClient() {
             <div className="lg:col-span-5">
               <div className="overflow-hidden rounded-lg border border-[#D9BC9A]/20 bg-[#140D09] shadow-2xl">
                 <img
-                  src="/images/about/founder-suparno.jpg"
+                  src="/images/about/founder-suparno.webp"
                   alt="Suparno, Founder imejz furniture sedang meninjau gambar kerja proyek"
                   width={600}
                   height={880}
@@ -542,7 +542,7 @@ export function TentangClient() {
           {/* Sisi Kiri: Foto Full-Bleed 50% Lebar Window */}
           <div className="relative h-72 w-full shrink-0 sm:h-80 lg:absolute lg:inset-y-0 lg:left-0 lg:z-[1] lg:h-full lg:w-[48%]">
             <img
-              src="/images/kitchen/Kitchenset-026.jpg"
+              src="/images/kitchen/Kitchenset-026.webp"
               alt="Detail presisi pengerjaan kitchen set dan kabinet kayu imejz furniture"
               width={1200}
               height={900}
@@ -613,7 +613,7 @@ export function TentangClient() {
         >
           {/* Background Image + Overlay Solid 50% & Gradasi 35-65 */}
           <img
-            src="/images/bedroom/Bedroom-025.jpg"
+            src="/images/bedroom/Bedroom-025.webp"
             alt=""
             aria-hidden="true"
             loading="lazy"

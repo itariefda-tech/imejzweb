@@ -79,7 +79,7 @@ export function ContactFooterSection() {
       >
         {/* Background Image + Overlay Solid 75% & Gradasi 35-65 */}
         <img
-          src="/images/custom/Custom-019.jpg"
+          src="/images/custom/Custom-019.webp"
           alt=""
           aria-hidden="true"
           loading="lazy"

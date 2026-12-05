@@ -54,23 +54,33 @@ export function Footer() {
             <nav aria-label="Tautan cepat footer" className="mt-4">
               <ul className="space-y-2.5 text-xs font-medium text-[#E5D7C6]/90 sm:text-[13px]">
                 <li>
-                  <Link href="/tentang" className="transition-colors hover:text-[#D9BC9A]">
+                  <Link href="/kitchen-set-tangerang-jakarta-barat/" className="transition-colors hover:text-[#D9BC9A]">
+                    Kitchen Set Custom
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/lemari-wardrobe-custom/" className="transition-colors hover:text-[#D9BC9A]">
+                    Wardrobe &amp; Lemari
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/furnitur-kantor-interior-custom/" className="transition-colors hover:text-[#D9BC9A]">
+                    Furnitur Kantor &amp; TV
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/insight/" className="transition-colors hover:text-[#D9BC9A]">
+                    Insight &amp; Panduan
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/tentang/" className="transition-colors hover:text-[#D9BC9A]">
                     Tentang
                   </Link>
                 </li>
                 <li>
                   <Link href="/#portofolio" className="transition-colors hover:text-[#D9BC9A]">
                     Portfolio
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#custom-interior" className="transition-colors hover:text-[#D9BC9A]">
-                    Custom Interior
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/tentang#proses-kerja" className="transition-colors hover:text-[#D9BC9A]">
-                    Proses
                   </Link>
                 </li>
                 <li>
@@ -194,12 +204,19 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Garis pemisah & Copyright */}
+        {/* Garis pemisah & Identitas Lokal + Copyright */}
         <div className="mt-6 border-t border-[#D9BC9A]/15 pt-4 text-center text-xs text-[#D9BC9A]/85">
-          <p className="font-semibold text-[#FAF8F5]">© 2026 IMEJZ Furniture</p>
-          <p className="mt-1">Merancang ruang yang nyaman untuk ditinggali.</p>
+          <p className="mx-auto max-w-4xl text-[11px] leading-relaxed text-[#E5D7C6]/90 sm:text-xs">
+            ImejZ Furniture — Workshop: Jl. Parung Jaya No.57, RT.001/RW.003,
+            Parung Jaya, Kec. Karang Tengah, Kota Tangerang, Banten 15159 |
+            Melayani Custom Kitchen Set &amp; Interior Tangerang, Jakarta Barat,
+            dan Jabodetabek.
+          </p>
+          <p className="mt-2 font-semibold text-[#FAF8F5]">
+            © 2026 IMEJZ Furniture
+          </p>
           <p className="mt-0.5 text-[11px] text-[#D9BC9A]/70">
-            All Rights Reserved.
+            Merancang ruang yang nyaman untuk ditinggali. All Rights Reserved.
           </p>
         </div>
       </div>

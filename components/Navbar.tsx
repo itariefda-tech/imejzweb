@@ -17,6 +17,7 @@ const NAV_LINKS = [
   { label: "Bedroom", href: "/#bedroom" },
   { label: "Custom Interior", href: "/#custom-interior" },
   { label: "Portofolio", href: "/#portofolio" },
+  { label: "Insight", href: "/insight" },
   { label: "Tentang", href: "/tentang" },
 ];
 

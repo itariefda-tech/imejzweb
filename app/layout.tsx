@@ -29,6 +29,20 @@ export const metadata: Metadata = {
     siteName: "ImejZ Furniture",
     locale: "id_ID",
     type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "ImejZ Furniture — Custom Kitchen Set, Mebel & Desain Interior Tangerang dan Jakarta Barat",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: ["/og-image.jpg"],
   },
   icons: {
     icon: [
@@ -48,6 +62,10 @@ const furnitureStoreJsonLd = {
   logo: "https://imejz-furniture.com/logo-google.png",
   image: "https://imejz-furniture.com/logo-google.png",
   telephone: "+62-818-7321-72",
+  email: "imejz.id@gmail.com",
+  priceRange: "$$",
+  hasMap:
+    "https://www.google.com/maps/place/Imejz+furniture+office/@-6.2048068,106.7065473,20.6z/data=!4m15!1m8!3m7!1s0x2e69f9dd2b42a7b7:0x8aef767dbf55215!2sJl.+Parung+Jaya+No.57,+RT.001%2FRW.003,+Parung+Jaya,+Kec.+Karang+Tengah,+Kota+Tangerang,+Banten+15159,+Indonesia!3b1!8m2!3d-6.1982149!4d106.7117615!16s%2Fg%2F11pkjc7hl0!3m5!1s0x2e69f90167dd188d:0x7bcc4281031957f5!8m2!3d-6.2048316!4d106.7065454!16s%2Fg%2F11n3pp7j_k",
   address: {
     "@type": "PostalAddress",
     streetAddress:
@@ -57,6 +75,38 @@ const furnitureStoreJsonLd = {
     postalCode: "15159",
     addressCountry: "ID",
   },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: -6.2048316,
+    longitude: 106.7065454,
+  },
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+      ],
+      opens: "09:00",
+      closes: "17:00",
+    },
+  ],
+  areaServed: [
+    { "@type": "Place", name: "Karang Tengah, Kota Tangerang" },
+    { "@type": "City", name: "Kota Tangerang" },
+    { "@type": "Place", name: "Ciledug" },
+    { "@type": "Place", name: "BSD City" },
+    { "@type": "City", name: "Jakarta Barat" },
+    { "@type": "Place", name: "Kembangan" },
+    { "@type": "Place", name: "Puri Indah" },
+    { "@type": "Place", name: "Meruya" },
+    { "@type": "Place", name: "Kebon Jeruk" },
+    { "@type": "Place", name: "Jabodetabek" },
+  ],
   sameAs: ["https://www.instagram.com/imejz.furniture/"],
 };
 

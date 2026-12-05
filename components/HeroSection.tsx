@@ -6,15 +6,15 @@ import { CinematicVideoWidget } from "./CinematicVideoWidget";
 
 const HERO_SLIDES = [
   {
-    src: "/images/kitchen/Kitchenset-030.jpg",
+    src: "/images/kitchen/Kitchenset-030.webp",
     alt: "Kitchen set & kitchen island kayu hangat dengan kabinet kaca LED karya imejz furniture",
   },
   {
-    src: "/images/living/Livingroom-025.jpeg",
+    src: "/images/living/Livingroom-025.webp",
     alt: "Ruang tamu dan lounge modern hangat dengan panel kayu custom imejz furniture",
   },
   {
-    src: "/images/bedroom/Bedroom_015.jpeg",
+    src: "/images/bedroom/Bedroom_015.webp",
     alt: "Set kamar tidur utama kayu oak dengan lemari built-in dan meja rias custom",
   },
 ];
@@ -266,9 +266,11 @@ export function HeroSection() {
           <h1 className="text-[clamp(2rem,1.35rem+2.4vw,3.35rem)] font-extrabold leading-[1.08] tracking-tight text-[#3E2A1E]">
             Custom Kitchen Set, Mebel &amp; Desain Interior Jakarta dan Tangerang.
           </h1>
-          <p className="mt-4 max-w-md text-base leading-relaxed text-[#5C4B3F] sm:text-lg">
-            Furnitur, interior, dan kitchen set custom yang dirancang pas untuk
-            rumah dan kebutuhan sehari-hari Anda.
+          <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#5C4B3F] sm:text-base">
+            Spesialis pembuatan kitchen set minimalis, furnitur kayu, mebel
+            custom, dan desain interior rumah maupun kantor. Dikerjakan presisi
+            dari workshop kami di Karang Tengah, Tangerang untuk melayani area
+            Jakarta Barat, Tangerang, dan Jabodetabek.
           </p>
 
           <div className="mt-6 flex flex-wrap items-center gap-6">

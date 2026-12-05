@@ -8,6 +8,7 @@ type WidgetPhase = "idle" | "entering" | "visible" | "fading-out" | "hidden";
 interface CinematicVideoWidgetProps {
   heroRef: React.RefObject<HTMLElement | null>;
   videoSrc?: string;
+  posterSrc?: string;
   className?: string;
 }
 
@@ -17,6 +18,7 @@ const FADE_OUT_FAILSAFE_MS = 800;
 export function CinematicVideoWidget({
   heroRef,
   videoSrc = "/videos/hero-web-imejz.mp4",
+  posterSrc = "/images/kitchen/Kitchenset-030.webp",
   className = "",
 }: CinematicVideoWidgetProps) {
   const [phase, setPhase] = useState<WidgetPhase>("idle");
@@ -232,6 +234,7 @@ export function CinematicVideoWidget({
             <video
               ref={videoRef}
               src={videoSrc}
+              poster={posterSrc}
               muted={isMuted}
               playsInline
               preload="metadata"

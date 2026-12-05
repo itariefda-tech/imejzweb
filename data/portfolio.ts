@@ -23,7 +23,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Kitchen Set",
     location: "BSD City, Tangerang",
     dimensions: "4,5 × 3,5 m",
-    image: "/images/kitchen/Kitchenset-030.jpg",
+    image: "/images/kitchen/Kitchenset-030.webp",
   },
   {
     id: "pf-02",
@@ -31,7 +31,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Kitchen Set",
     location: "Kemang, Jakarta Selatan",
     dimensions: "3,5 × 2,8 m",
-    image: "/images/kitchen/Kitchenset-026.jpg",
+    image: "/images/kitchen/Kitchenset-026.webp",
   },
   {
     id: "pf-03",
@@ -39,7 +39,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Bedroom",
     location: "Pondok Indah, Jakarta",
     dimensions: "4,5 × 4,0 m",
-    image: "/images/bedroom/Bedroom-025.jpg",
+    image: "/images/bedroom/Bedroom-025.webp",
   },
   {
     id: "pf-04",
@@ -47,7 +47,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Bedroom",
     location: "Bintaro Jaya, Tangerang Selatan",
     dimensions: "3,8 × 3,5 m",
-    image: "/images/bedroom/Bedroom_015.jpeg",
+    image: "/images/bedroom/Bedroom_015.webp",
   },
   {
     id: "pf-05",
@@ -55,7 +55,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Office Room",
     location: "Kelapa Gading, Jakarta Utara",
     dimensions: "4,0 × 3,6 m",
-    image: "/images/office/Officeroom_016.jpeg",
+    image: "/images/office/Officeroom_016.webp",
   },
   {
     id: "pf-06",
@@ -63,7 +63,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Living Room",
     location: "Menteng, Jakarta Pusat",
     dimensions: "5,0 × 4,2 m",
-    image: "/images/living/Livingroom_015.jpeg",
+    image: "/images/living/Livingroom_015.webp",
   },
   {
     id: "pf-07",
@@ -71,7 +71,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Custom Interior",
     location: "Summarecon Serpong",
     dimensions: "6,0 × 4,5 m",
-    image: "/images/custom/Custom-019.jpg",
+    image: "/images/custom/Custom-019.webp",
   },
   {
     id: "pf-08",
@@ -79,7 +79,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Custom Interior",
     location: "Dago, Bandung",
     dimensions: "1,2 × 0,5 m",
-    image: "/images/custom/Custom-015.jpg",
+    image: "/images/custom/Custom-015.webp",
   },
   {
     id: "pf-09",
@@ -87,7 +87,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Bedroom",
     location: "Pantai Indah Kapuk, Jakarta",
     dimensions: "3,6 × 3,0 m",
-    image: "/images/bedroom/Bedroom_016.jpeg",
+    image: "/images/bedroom/Bedroom_016.webp",
   },
   {
     id: "pf-10",
@@ -95,7 +95,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Bedroom",
     location: "Senopati, Jakarta Selatan",
     dimensions: "3,4 × 3,0 m",
-    image: "/images/bedroom/Bedroom_017.jpeg",
+    image: "/images/bedroom/Bedroom_017.webp",
   },
   {
     id: "pf-11",
@@ -103,7 +103,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Kitchen Set",
     location: "Alam Sutera, Tangerang",
     dimensions: "3,2 × 2,4 m",
-    image: "/images/kitchen/Kitchenset-025.jpeg",
+    image: "/images/kitchen/Kitchenset-025.webp",
   },
   {
     id: "pf-12",
@@ -111,7 +111,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Office Room",
     location: "Cipete, Jakarta Selatan",
     dimensions: "4,0 × 3,5 m",
-    image: "/images/office/Officeroom_015.jpeg",
+    image: "/images/office/Officeroom_015.webp",
   },
   {
     id: "pf-13",
@@ -119,7 +119,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Living Room",
     location: "Citraland, Surabaya",
     dimensions: "5,5 × 4,5 m",
-    image: "/images/living/Livingroom-026.jpeg",
+    image: "/images/living/Livingroom-026.webp",
   },
   {
     id: "pf-14",
@@ -127,7 +127,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Office Room",
     location: "Kuningan, Jakarta Selatan",
     dimensions: "4,2 × 3,4 m",
-    image: "/images/office/Officeroom_020.jpeg",
+    image: "/images/office/Officeroom_020.webp",
   },
   {
     id: "pf-15",
@@ -135,7 +135,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Custom Interior",
     location: "Setiabudi, Bandung",
     dimensions: "3,8 × 3,2 m",
-    image: "/images/custom/Custom-017.jpg",
+    image: "/images/custom/Custom-017.webp",
   },
   // Halaman 2 Portofolio (15 proyek tambahan dari sisa aset nyata)
   {
@@ -144,7 +144,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Kitchen Set",
     location: "Pantai Indah Kapuk, Jakarta",
     dimensions: "3,6 × 2,6 m",
-    image: "/images/kitchen/Kitchenset-029.jpg",
+    image: "/images/kitchen/Kitchenset-029.webp",
   },
   {
     id: "pf-17",
@@ -152,7 +152,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Kitchen Set",
     location: "Serpong, Tangerang Selatan",
     dimensions: "3,2 × 2,5 m",
-    image: "/images/kitchen/Kitchenset_015.jpeg",
+    image: "/images/kitchen/Kitchenset_015.webp",
   },
   {
     id: "pf-18",
@@ -160,7 +160,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Bedroom",
     location: "Cilandak, Jakarta Selatan",
     dimensions: "4,0 × 3,6 m",
-    image: "/images/bedroom/Bedroom_019.jpeg",
+    image: "/images/bedroom/Bedroom_019.webp",
   },
   {
     id: "pf-19",
@@ -168,7 +168,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Bedroom",
     location: "Bintaro, Tangerang Selatan",
     dimensions: "3,2 × 3,0 m",
-    image: "/images/bedroom/Bedroom_018.jpeg",
+    image: "/images/bedroom/Bedroom_018.webp",
   },
   {
     id: "pf-20",
@@ -176,7 +176,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Office Room",
     location: "Sudirman, Jakarta Pusat",
     dimensions: "5,0 × 3,0 m",
-    image: "/images/office/Officeroom_018.jpeg",
+    image: "/images/office/Officeroom_018.webp",
   },
   {
     id: "pf-21",
@@ -184,7 +184,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Office Room",
     location: "SCBD, Jakarta Selatan",
     dimensions: "4,4 × 3,8 m",
-    image: "/images/office/Officeroom_017.jpeg",
+    image: "/images/office/Officeroom_017.webp",
   },
   {
     id: "pf-22",
@@ -192,7 +192,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Office Room",
     location: "Mega Kuningan, Jakarta",
     dimensions: "8,0 × 2,4 m",
-    image: "/images/office/Officeroom_021.jpeg",
+    image: "/images/office/Officeroom_021.webp",
   },
   {
     id: "pf-23",
@@ -200,7 +200,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Living Room",
     location: "Kebayoran Baru, Jakarta",
     dimensions: "5,5 × 4,5 m",
-    image: "/images/living/Livingroom-025.jpeg",
+    image: "/images/living/Livingroom-025.webp",
   },
   {
     id: "pf-24",
@@ -208,7 +208,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Living Room",
     location: "Menteng, Jakarta Pusat",
     dimensions: "4,8 × 4,0 m",
-    image: "/images/living/Livingroom-027.jpeg",
+    image: "/images/living/Livingroom-027.webp",
   },
   {
     id: "pf-25",
@@ -216,7 +216,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Living Room",
     location: "Karawaci, Tangerang",
     dimensions: "4,2 × 3,5 m",
-    image: "/images/living/Livingroom-028.jpeg",
+    image: "/images/living/Livingroom-028.webp",
   },
   {
     id: "pf-26",
@@ -224,7 +224,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Living Room",
     location: "Pondok Indah, Jakarta",
     dimensions: "4,6 × 4,2 m",
-    image: "/images/living/Livingroom-029.jpg",
+    image: "/images/living/Livingroom-029.webp",
   },
   {
     id: "pf-27",
@@ -232,7 +232,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Living Room",
     location: "Kemang, Jakarta Selatan",
     dimensions: "5,0 × 3,2 m",
-    image: "/images/living/Livingroom_016.jpeg",
+    image: "/images/living/Livingroom_016.webp",
   },
   {
     id: "pf-28",
@@ -248,7 +248,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Custom Interior",
     location: "Depok, Jawa Barat",
     dimensions: "2,6 × 0,8 m",
-    image: "/images/custom/Custom-018.jpeg",
+    image: "/images/custom/Custom-018.webp",
   },
   {
     id: "pf-30",
@@ -256,6 +256,6 @@ export const portfolioItems: PortfolioItem[] = [
     category: "Office Room",
     location: "Thamrin, Jakarta Pusat",
     dimensions: "3,0 × 2,6 m",
-    image: "/images/office/Officeroom_019.jpeg",
+    image: "/images/office/Officeroom_019.webp",
   },
 ];
