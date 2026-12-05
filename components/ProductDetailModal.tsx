@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { X, Ruler, MessageCircle } from "lucide-react";
 import { ProductItem } from "@/data/products";
 
@@ -118,14 +119,14 @@ export function ProductDetailModal({
           </div>
 
           <div className="flex flex-wrap gap-2.5 pt-2">
-            <a
-              href="#kontak"
+            <Link
+              href="/#kontak"
               onClick={onClose}
               className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#9E6B43] px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-[#3E2A1E]"
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
               Pesan &amp; Konsultasi
-            </a>
+            </Link>
           </div>
         </div>
       </div>
