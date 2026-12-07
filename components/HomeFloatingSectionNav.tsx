@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import {
   BedDouble,
   Briefcase,
+  Film,
   HelpCircle,
   Home,
   Images,
@@ -26,6 +27,7 @@ const HOME_SECTION_NAV: SectionNavItem[] = [
   { id: "living-room", label: "Living Room", Icon: Sofa },
   { id: "bedroom", label: "Bedroom", Icon: BedDouble },
   { id: "custom-interior", label: "Custom Interior", Icon: Layers },
+  { id: "reels", label: "Reels", Icon: Film },
   { id: "portofolio", label: "Portofolio", Icon: Images },
   { id: "faq", label: "Informasi & Workshop", Icon: HelpCircle },
   { id: "kontak", label: "Kontak", Icon: Mail },

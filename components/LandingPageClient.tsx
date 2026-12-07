@@ -13,6 +13,7 @@ import { HeroSection } from "./HeroSection";
 import { CatalogCarouselSection } from "./CatalogCarouselSection";
 import { SplitRoomSection } from "./SplitRoomSection";
 import { CustomInteriorSection } from "./CustomInteriorSection";
+import { ReelsSection } from "./ReelsSection";
 import { PortfolioSection } from "./PortfolioSection";
 import { FaqSection } from "./FaqSection";
 import { ContactFooterSection } from "./ContactFooterSection";
@@ -91,7 +92,10 @@ export function LandingPageClient() {
         {/* 6. Custom Interior — Konsep Solid Kayu (#C49A6C) + Center-Solid */}
         <CustomInteriorSection />
 
-        {/* 7. Portofolio + Why Me (1 Section Auto-Fit Window) */}
+        {/* 7. Reels Video Medsos — 1 Tampilan Carousel Manual */}
+        <ReelsSection />
+
+        {/* 8. Portofolio + Why Me (1 Section Auto-Fit Window) */}
         <PortfolioSection />
 
         {/* 8. FAQ SEO-Friendly */}
