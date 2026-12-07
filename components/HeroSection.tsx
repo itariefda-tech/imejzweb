@@ -261,28 +261,28 @@ export function HeroSection() {
       <HeroBlueprintSvg />
 
       {/* Konten Teks, Tombol & Cinematic Video Widget Sisi Kiri (z-10) */}
-      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 items-start px-6 pt-8 pb-10 sm:px-10 lg:px-12 lg:pt-10 lg:pb-12 xl:pt-14">
+      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 items-start px-6 pt-8 pb-10 sm:px-10 lg:px-12 lg:pt-[clamp(1.25rem,3.6dvh,3.5rem)] lg:pb-[clamp(1.25rem,3.4dvh,3rem)]">
         <div className="w-full max-w-xl lg:w-[50%]">
-          <h1 className="text-[clamp(2rem,1.35rem+2.4vw,3.35rem)] font-extrabold leading-[1.08] tracking-tight text-[#3E2A1E]">
+          <h1 className="text-balance text-[clamp(1.85rem,1.25rem_+_2.4vw,2.75rem)] font-extrabold leading-[1.08] tracking-tight text-[#3E2A1E] lg:text-[clamp(1.65rem,min(1.35rem_+_2.4vw,-0.9rem_+_6.9dvh),3.35rem)]">
             Custom Kitchen Set, Mebel &amp; Desain Interior Jakarta dan Tangerang.
           </h1>
-          <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#5C4B3F] sm:text-base">
+          <p className="mt-4 max-w-lg text-pretty text-sm leading-relaxed text-[#5C4B3F] sm:text-base lg:mt-[clamp(0.625rem,1.8dvh,1.25rem)] lg:text-[clamp(0.8125rem,0.49rem_+_0.86dvh,1rem)] lg:leading-[1.55]">
             Spesialis pembuatan kitchen set minimalis, furnitur kayu, mebel
             custom, dan desain interior rumah maupun kantor. Dikerjakan presisi
             dari workshop kami di Karang Tengah, Tangerang untuk melayani area
             Jakarta Barat, Tangerang, dan Jabodetabek.
           </p>
 
-          <div className="mt-6 flex flex-wrap items-center gap-6">
+          <div className="mt-6 flex flex-wrap items-center gap-6 lg:mt-[clamp(0.875rem,2.4dvh,1.75rem)]">
             <a
               href="#portofolio"
-              className="inline-flex min-h-12 items-center justify-center rounded-md bg-[#9E6B43] px-7 py-3 text-sm font-bold text-[#FAF8F5] shadow-sm transition-colors hover:bg-[#3E2A1E]"
+              className="inline-flex min-h-11 items-center justify-center rounded-md bg-[#9E6B43] px-7 py-2.5 text-sm font-bold text-[#FAF8F5] shadow-sm transition-colors hover:bg-[#3E2A1E] lg:min-h-12 lg:py-3"
             >
               Lihat Portofolio
             </a>
             <a
               href="#kontak"
-              className="inline-flex min-h-12 items-center gap-2 text-sm font-semibold text-[#3E2A1E] transition-colors hover:text-[#9E6B43]"
+              className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-[#3E2A1E] transition-colors hover:text-[#9E6B43] lg:min-h-12"
             >
               Cara Pemesanan
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -292,7 +292,7 @@ export function HeroSection() {
           {/* Cinematic Video Widget tepat di bawah teks & tombol */}
           <CinematicVideoWidget
             heroRef={heroRef}
-            className="mt-6 w-full max-w-[340px] sm:max-w-[380px] lg:mt-7 lg:max-w-[360px] xl:max-w-[400px]"
+            className="mt-6 w-full max-w-[340px] sm:max-w-[380px] lg:mt-[clamp(0.875rem,2.6dvh,1.75rem)] lg:max-w-[clamp(250px,38dvh,400px)]"
           />
         </div>
       </div>
